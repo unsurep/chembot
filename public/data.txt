@@ -1,0 +1,1328 @@
+CHEMISTRY:
+
+
+1.0. INTRODUCTION
+Chemistry is the branch of science that deals with the properties, composition, and structure of substances (matter), the transformations they undergo, and the energy that is released or absorbed during these processes.
+Science is the process by which we learn about the natural universe by observing, testing, and then generating models that explain our observations.
+Every substance, whether naturally occurring or artificially produced, consists of one or more of the hundred-odd species of atoms that have been identified as elements. Although these atoms, in turn, are composed of more elementary particles, they are the basic building blocks of chemical substances. Chemistry, therefore, is concerned not with the subatomic domain but with the properties of atoms and the laws governing their combinations and how the knowledge of these properties can be used to achieve specific purposes.
+Chemistry also is concerned with the utilization of natural substances and the creation of artificial ones. Cooking, fermentation, glass making, and metallurgy are all chemical processes that date from the beginnings of civilization. Today, vinyl, Teflon, liquid crystals, semiconductors, and superconductors represent the fruits of chemical technology.
+In the scope of its subject, chemistry occupies an intermediate position between physics and biology. It is sometimes called the central science because it provides a foundation for understanding both basic and applied scientific disciplines at a fundamental level. For example, chemistry explains aspects of plant growth (botany), the formation of igneous rocks (geology), how atmospheric ozone is formed and how environmental pollutants are degraded (ecology), the properties of the soil on the Moon (cosmochemistry), how medications work (pharmacology), and how to collect DNA evidence at a crime scene (forensics).
+Chemistry has contributed greatly towards providing our basic needs and improving the quality of our life. Thus, it is the study of literally everything around us - The food we eat, the liquid we drink, the gases we breathe, explosives used by military and the drugs we take.
+1.1. Branches of Chemistry and their Relevance to Nursing Practice
+1. Organic Chemistry: This is the study of carbon and its compounds. It is the study of chemistry of life and reactions occurring in living organisms. The followings are its relevance to nursing practice:
+It is important to improving current medicines and products and discovering new ones.
+It helps a nurse to understand different organic compounds and chemical reactions occurring in human body.
+It can be used to study the composition of breast milk and other bodily fluids.
+It helps to understand the behaviour and compositions of carbohydrates, fats, drugs, proteins, vitamins and their roles in patient's health.
+Inorganic Chemistry: This is the study of inorganic compounds or compounds that do not contain a C-H bond. It is the study of compounds that do not contain carbon as the main element.
+
+
+It can be used to study the properties of minerals, metals, and other inorganic compounds, that may be used in nursing practice.
+3. Pharmacology: This is the study of mechanism of drug action and the influence of drugs on an organism. It enables nurses to understand how medicines affect and alter diseases and the study of adverse reactions in the body leading to allergies and other complications that might arise.
+4. Analytical Chemistry: This is the study of chemistry of matter and the development of tools to measure properties of matter. Analytical chemistry includes qualitative and quantitative analysis, separation techniques, extractions and distillations.
+Analytical chemistry helps in administering medicine to patients and can be used to study the chemical composition of bodily fluids, drugs, and other materials used in nursing practice.
+5. Biochemistry: This is the study of chemical reactions that take place in living organisms. It provides an understanding of the chemical processing in living things between carbohydrates, proteins, lipids, and nucleic acids. Biochemistry can be applied to the study of human reproduction and pregnancy.
+6. Physical Chemistry: This is the branch of chemistry that applies physics to the study of chemistry, which commonly includes the application of the thermodynamics and quantum mechanics to chemistry. It can be used to study the properties of gases, liquids, and solids and how these properties change under different conditions.
+7. Industrial Chemistry: This is the study of how to manufacture chemicals including those used in medicines and health care. Nurses need to have an understanding of industrial chemistry in order to ensure that medications and other materials they use are safe and effective. They must be aware of how medications are manufactured and how they are regulated to ensure safety.
+1.2. Relevance of Chemistry in Nursing Practice
+Chemistry plays a vital role in nursing practice, providing the foundational knowledge for understanding medications, bodily processes, and diagnosing and treating illnesses. It enables nurses to administer medications safely, monitor patient responses, and interpret diagnostic results, ultimately improving patient care and outcomes.
+In essence, chemistry provides nurses with the tools and knowledge they need to understand the complex chemical processes within the human body and to administer medications and treatments safely and effectively.
+Key ways chemistry is relevant to nursing practice:
+Understanding Medications: Chemistry helps nurses understand how medications work at a molecular level, their mechanisms of action, and potential side effects. This knowledge is crucial for safe and effective medication administration.
+Understanding Body Chemistry: Chemistry provides a framework for understanding the body's chemical processes, including metabolism, acid-base balance, and electrolyte balance. This understanding is essential for diagnosing and treating conditions like acidosis and alkalosis.
+
+
+Symbols of Elements from Latin Names
+Element
+Latin Name
+Symbol
+Iron
+Ferrum
+Fe
+Sodium
+Natrium
+Na
+Copper
+Cuprum
+Cu
+Gold
+Aurum
+Au
+Lead
+Plumbum
+Pb
+Mercury
+Hydrargyrum
+Hg
+Potassium
+Kalium
+K
+Silver
+Argentum
+Ag
+Tin
+Stannum
+Sn
+
+2.9.1. Valencies of Elements and Radicals
+Valency of an element is a property of its atomic structure. It is the combining power of an element. It can also be referred to as oxidation number which is the number of valence electrons present in an atom. The valency allows us to construct the formulae of compounds from component elements.
+Radicals refer to coming together of different atoms to react as a single unit. These are compounds that carry charges e.g. OH⁻, NH₄⁺, SO₄²⁻, NO₃⁻.
+2.9.2. Valencies of some Elements and Oxidative States
+Symbol
+Valency
+Oxidative state
+Na
+1
++1
+Ca
+2
++2
+K
+1
++1
+H
+1
++1
+Mg
+2
++2
+O
+2
+-2
+Cl
+1
+-1
+Al
+1
+-1
+S
+2,4
+-2, -4
+C
+-
+-
+
+
+
+3. Developing New Treatments and Technologies: Chemistry is at the forefront of developing new drugs, diagnostic tools, and medical technologies, which can be used to improve patient care.
+4. Understanding Drug Interactions: Chemistry helps nurses understand how different medications interact with each other and with the body, allowing them to anticipate and prevent adverse drug interactions.
+5. Ensuring Safe Medication Administration: A good understanding of chemistry is crucial for correctly calculating dosages, understanding routes of administration, and knowing which medications are compatible with each other.
+6. Understanding Disease Mechanisms: Chemistry helps nurses understand the chemical changes that occur in the body during disease processes, allowing them to better understand the patient's condition and provide appropriate care.
+7. Advancing Nursing Practice: By staying up-to-date on the latest chemistry research, nurses can implement evidence-based practices and improve the quality of care they provide.
+9. Interpreting Laboratory Results: Chemistry also helps nurses analyze the blood test, urine test, and lab report. Knowing about blood pH levels (the normal range is 7.35–7.45) or abnormal glucose levels helps diagnose diseases such as diabetes or kidney disease.
+9. Infection Control and Sterilization: Nurses apply chemical disinfectants like chlorhexidine, hydrogen peroxide, and alcohol-based solutions to prevent infection. Sterilizing medical instruments is important for patient safety.
+10. Enhancing Medical Research and Innovations: Nurses understand how new drugs and treatments work at a chemical level and contribute to medical research. This knowledge improves ways to provide care ethically and more humanely.
+
+2.0. NATURE OF MATTER
+2.1. Particulate Nature of Matter
+Matter is anything that has mass and occupies space. It comprises of the following elementary particles: atoms, molecules, ions.
+1. Atom: An atom is the smallest particle of a chemical element that retains the properties of the element. it consists of protons, neutrons, and electrons. It is electrically neutral because it has a net charge of zero.
+2. Molecules: A molecule is the smallest unit of chemical compound that retains the properties of the substance. It consists of two or more atoms bonded together through chemical bonds. It can be classified as:
+Diatomic Molecules: These are molecules that compose of two atoms, e.g., O₂, H₂, N₂, Cl₂, etc.
+Polyatomic Molecules: These are molecules that compose of more than two atoms such as H₂O, CO₂, etc.
+
+
+It can be represented by a chemical formula
+Components are present in fixed ratio by mass
+A compound is formed as a result of a chemical change
+3. Mixtures: A mixture is a substance which contains two or more elements which can easily be separated by physical methods. e.g., blood, air, soil, etc.
+2.5. Physical Properties of Matter The physical properties of matter include:
+colour, odour, taste, and hardness
+boiling and melting points
+solubility, volume, and molecular weight
+density and viscosity
+2.6. Chemical Properties of Matter
+Flammability: The ability of matter to catch fire and burn
+Reactivity with acids and base
+Reactivity with oxygen
+Matter can undergo chemical changes such as combustion, decomposition, and synthesis (combining of two or more substances to form new compounds).
+2.7. SEPARATION TECHNIQUES
+Separation techniques in chemistry involve separating mixtures or solutions into their individual components based on physical or chemical properties. Common methods include:
+Sieving: Separates solid particles of different sizes using a sieve. The mixture is placed on a sieve with a mesh size of a particular size. Particles smaller than the mesh size of the sieve will pass through the sieve while the bigger parts remain on the sieve.
+Decantation: A crude way of separating insoluble solids from liquids, as the liquid is poured away and collected in another container. Note that the insoluble solid should be able to settle down on standing and this method is not effective for obtaining clear liquid from the mixture especially when the insoluble solid is very fine and light.
+Filtration: Separation of solids or groups of solids from the liquid in a mixture, using a medium through which the liquid can pass. The medium which we are using over here is the filter paper.
+Evaporation: The method is used to separate a solute from a solution. The solvent is boiled off and escape into the air while the solute is left behind in the holding container. Note that this method is not suitable for use on solutes which can decompose by heating.
+Crystallisation: This is used to separate salts which decompose easily on heating from their solutions. The salt solution is first heated to evaporate some of the solvent. The solution becomes saturated. When the saturated solution is cooled, crystals of the solute begin to form, e.g., CuSO₄.5H₂O, Cu(NO₃)₂. It is used in the industry for manufacture of drugs and in sugar production.
+(Handwritten note: addition of chemical is coagulation / chemical added is called coagulate)
+
+The dissolution of common salt in water
+Changes in the states of matter such as melting of solids to liquids, the freezing of liquids to solids, the vaporization of liquids to gases, the liquefaction or gases to liquids, and the sublimation and crystallization.
+Magnetization and demagnetization of iron rods
+The separation of mixtures by evaporation, distillation, fractional distillation, sublimation and crystallization.
+2.8.1.1. Physical Changes in the Body
+Examples of Physical changes in the body include the followings:
+Muscle contraction and relaxation
+Heart beat and blood circulation
+Breathing and lung expansion
+Sweating and temperature regulation
+Urination and waste removal
+Hunger and satiation signals
+Hair growth, wound healing and tissue repairs.
+2.8.2. Chemical Changes
+A chemical change is one which is not easily reversed and in which no new substance is formed. Examples include:
+The dissolution of fire wood burns with flame giving out heat and light
+The dissolution of metals and limestone in acids
+The rusting of iron and fermentation
+Addition of water to quicklime
+Souring of food.
+2.8.2.1. Chemical Changes in the Body
+Metabolic process such as glycolysis (break down of energy to produce energy ATP), protein synthesis (the assembly of amino acid to produce protein), lipid metabolism (the break down and synthesis of lipids which provides energy).
+
+
+Digestive processes such as oxygenation of haemoglobin (the binding of oxygen to the red blood cells, allowing oxygen to be transported to tissues), and carbon dioxide transport (the...
+
+
+Respiratory processes such as carbohydrate hydrolysis (the breakdown of fat into smaller particles (simple sugar), and fat emulsification (the breakdown of fat into smaller particles). ...transport of CO₂ from tissues to the lungs where it is exhaled).
+
+
+
+2.8.3. Differences between Chemical Change and Physical Change
+Chemical Change
+Physical Change
+It is usually irreversible
+It is reversible
+New chemical compositions are formed
+No new chemical compositions are formed
+Often involves greater amount of heat, light
+It does not involve great loss of heat energy
+There is a change in masses of substances
+No change in masses of substances
+Physical and chemical properties are affected
+Only physical properties are affected
+
+Examples are rusting of iron, fermentation etc. | Examples are melting of ice, boiling of water etc.
+A change that results in the formation of new substances.
+2.8.4. Importance of Physical and Chemical Changes in Nursing Practice
+Understanding how drugs dissolve helps ensure proper dosage
+Managing patient body temperature (fever) involves physical changes
+It helps nurses to understand how drugs chemically change in the body (metabolism of drugs)
+Digestion involves chemical changes; the knowledge helps in dietary planning and patient education.
+It helps a nurse in administration of medications to patients. Nurses need to understand drug interactions, how medication works or how it is absorbed.
+Many physiological processes involve chemical reactions, such as cellular respiration, digestion, acid-base balance.
+It helps in diagnostic testing. Chemical reactions in tests (like glucose or pregnancy tests) help a nurse to identify decreased conditions.
+It helps in wound care and sterilization. Chemical reactions are involved in disinfection and sterilization using antiseptic or hydrogen peroxide. Physical changes involve applying heat to sterilize instruments.
+Nurses educate patients with diabetes, renal disease, or gastrointestinal disorders... Understanding how food undergoes chemical change during metabolism helps in planning diets especially for patients with diabetes, renal disease, or gastrointestinal disorders to understand how different nutrients affect their body chemistry.
+9. CHEMICAL SYMBOLS OF ELEMENTS
+The chemical symbol of an element is a one or two letter notation representing a particular element. The chemical symbol of an element consists of the first letter of an element usually written in capital letter together with the small letter from its name is used. Examples: S for Sulphur, C for Carbon, Ca for Calcium, Mg for Magnesium, Cl for Chlorine etc.
+Where the first letter had already been adopted, the initial letter in capital, together with the small symbol of an element consists of the first letter of an element usually, written in capital letter where the first letter had already been adopted, the initial letter in capital, together with the small symbol are derived from their Latin names in similar way.
+
+Fractional Crystallisation: This is used to separate two or more solutes which are present in the same solution in roughly equal amounts. The solubility of different solutes in the given solvent must differ at different temperatures. During the cooling process, at a particular temperature, crystals of the relevant solute will come out of solution leaving behind the others which are still within their limits of solubility.
+Distillation: To separate and collect solvent from a solution of solutes, or in a mixture of two different liquids (with different boiling points), with the use of heat. It is used for the separation of miscible liquids with different boiling points. It is used in the manufacture of gin and distilled water respectively.
+Fractional Distillation: This is used to separate a mixture of two or more miscible liquids with different boiling points into its component parts or fractions. It is used to separate miscible liquids with different but very close boiling point. Crude oil and air contain many important products. Each of their products can be recovered by fractional distillation. This method is more efficient than simple distillation.
+Sublimation: To separate a mixture of solids containing one which sublimes and one (or more than one) which does not, by heating the mixture. That is solids that change directly to gaseous state without passing through liquid state. Examples are Iodine and Ammonium Chloride, NH₄Cl.
+Separation Funnel: This is used to separate two immiscible liquids with different density. When two immiscible liquids are placed in a separating funnel, two layers are formed. To separate the two layers using separating funnel, the lower denser liquid layer is tapped off, leaving the upper less dense liquid layer in the funnel.
+Magnetization or Magnetic Attraction: This method involves the separation of magnetic substances from non-magnetic substances by means of a magnet.
+Chromatography: Used to separate a mixture of solutes (or liquid) with different solubility and degree of adsorption. This method uses a porous or absorbent medium (e.g. paper or jel) and a solvent which can move over the material. This method is commonly used for separating a mixture of dyes in ink or different types of sugars (e.g. glucose, fructose, sucrose).
+Centrifugation: A centrifuge Separates components based on density by spinning a mixture at high speeds. The spinning causes heavier solid particles in the suspension to settle at the bottom of the test-tube. They settle there while the clear liquid separates out as an upper layer which can be easily decanted. Different components of blood cells can be separated using this method.
+2.8. PHYSICAL AND CHEMICAL CHANGE
+Matter undergoes changes. These changes maybe temporary and easily reversible or they may be permanently and very difficult to reverse.
+2.8.1. Physical Changes A physical change is one which is easily reversed and which no new substances are formed. Examples include the followings:
+
+2.9.3. Valencies of Some Radicals
+Radical
+Valency
+Oxidative state
+S
+1,3
+-1,-3
+Al
+1,2
+-1,-2
+Br
+1,3,5
+-1,-3,-5
+N
+2,4
+-2,-4
+Ammonium ion, NH₄⁺
+1
++1
+Hydroxide ion, OH⁻
+1
+-1
+Trioxochlorite (v) ion, ClO₃⁻
+1
+-1
+Tetraoxomanganate (vii) ion, MnO₄⁻
+1
+-1
+Trioxocarbonate (iv) ion, CO₃²⁻
+2
+-2
+Tetraoxosulphate (vi) ion, SO₄²⁻
+2
+-2
+Tetraoxophosphate (v) ion, PO₄³⁻
+3
+-3
+Heptaoxodichromate (v) ion, Cr₂O₇²⁻
+2
+-3
+Trioxonitrate (v) ion, NO₃⁻
+1
+-1
+
+2.9.4. Writing of Chemical Formulae from Valencies
+A molecule of a substance is represented by the symbols of its component elements. Such a representation is known as chemical formula. In writing simple formulas, it is important to understand valencies of elements and radicals.
+Hydrogen sulphide: H₂S (diagram shown with cross-valency method)
+
+
+Sodium chloride: NaCl (diagram shown)
+
+
+
+Calcium Chloride: CaCl₂
+Sodium tetraoxosulphate (vi): Na₂SO₄
+Calcium hydroxide: Ca(OH)₂
+Magnesium oxide: MgO (Note: shown as CaO in image but labelled Magnesium oxide)
+Aluminium oxide: Al₂O₃
+Exercise Construct the formula of the following chemical compounds: (a) Trioxonitrate (v) acid (b) Tetraoxosulphate (vi) acid (c) Calcium trioxocarbonate (iv) (d) Sodium trioxonitrate (v) (e) Magnesium hydroxide (f) Potassium tetraoxosulphate (vi) (g) Ammonium hydroxide (h) Magnesium trioxonitrate (v). (i) Carbon tetrachloride (j) Aluminium hydroxide.
+2.10. Chemical Equations Chemical reactions can be represented by chemical equations involving only formulae and symbols. The reactants are written in their formulae form on the lefthand side of the equation, while the products are written on the written hand side. An arrow symbol (→) leads from the reactants to the products.
+Examples: Mg + 2HCl → MgCl₂ + H₂ Na + Cl → NaCl NaOH + HCl → NaCl + H₂O
+2.10.1 Importance of Chemical Equation
+Chemical equation tells the reactant and product involved in the reaction
+It tells the individual elements and radicals involved
+It tells the stoichiometry of the reaction. i.e., the mole ratio and the mass ratio of the reactants and products
+It tells the state of matter in which the substances are present
+
+Characteristics of Covalent Compounds
+The compounds consist of molecules which have a definite shape
+They are either gases or volatile liquids because they are not bound by strong attractive forces.
+They are electrically neutral
+They are non-electrolyte. They do not conduct electricity
+The molecules are held together by weak intermolecular bonds such as hydrogen bonds, and Vander Waals forces.
+They have low boiling and melting point
+They are non-polar. They do not ionize and they are insoluble in water. They can only dissolve in non-polar solvent.
+Electrons are shared between the reacting atoms.
+2.12.3. Hydrogen Bonds: The hydrogen bond is an intermolecular force which arises when hydrogen is covalently bonded or linked to strongly electronegative elements such as N, O, F, Br. i.e., they have very strong affinity for electrons e.g., HF, HBr, OH, etc.
+3.0. ACIDS
+Acids are associated with the sour taste of some fruits. They change blue litmus paper to red. They react with base to form salt and water.
+Svante Arrhenius (1884) defined an acid as a substance which produces hydrogen ions (proton), H⁺ or hydroxonium ions, H₃O⁺ as the only positive ion when dissolved in water.
+HCl(g) → H⁺(aq) + Cl⁻(aq) HNO₃(l) → H⁺(aq) + NO₃⁻(aq) H₂SO₄(l) → 2H⁺(aq) + SO₄²⁻(aq) HNO₃(aq) + H₂O(l) → H₃O(aq)⁺ + NO₃(aq)⁻
+Bronsted-Lowry (1923) defined an acid as a proton donor. CH₃COOH + NH₃ → CH₃COO⁻ + NH₄⁺ → conjugate acid HCl + H₂O → H₃O⁺ + Cl⁻
+(Handwritten notes: It forms dative bond / Conjugate acid / Conjugate base)
+
+This attractive force between positively charged ions and negatively charged ions constitutes the electrovalent or ionic bond.
+Examples of Electrovalent Combination i. Formation of Na⁺Cl⁻ Na + Cl → Na⁺Cl⁻
+(Diagrammatic Representation showing Sodium + Chlorine → Sodium Chloride)
+ii. Formation of Mg²⁺O²⁻ iii. Formation of Mg²⁺Cl₂⁻ iv. Formation of KCl etc.
+Characteristics of Electrovalent Compounds
+Electrovalent compounds have a high boiling and melting point because of the strong electrovalent bond between the ions.
+They dissolve readily in water
+It involves the transfer of electrons from metallic atom to non-metallic atom
+Formation of ions
+They are polar compounds. They conduct electricity and can be referred to as electrolytes.
+2.12.2. Covalent combination: There are two types of covalent combination: Ordinary and coordinate (dative) covalent combination.
+a. Ordinary Covalent Combination: In covalent combination, there is no transfer of electrons between the atoms. Instead, there is a sharing of a pair of electrons between the two reacting non-metallic atoms so that both can attain the stable octet structure. This pair of electrons is known as the shared pair. Each reacting atom contributes one member of a shared pair, thus molecules and not ions are formed in covalent combination.
+(Handwritten: 2H + H → H₂ ordinary (Because the shared equal electrons)
+Examples:
+Formation of hydrogen molecule, H₂ ordinary
+Formation of Chlorine molecule, Cl₂ (Cl• + Cl → Cl₂)
+Formation of water molecule, H₂O•
+Formation of methane molecule, CH₄
+Formation of ammonia molecule, NH₃ ordinary
+Formation of oxygen molecule, O₂
+Formation of nitrogen molecule, N₂ CO₂
+
+2.11. Biological Importance of Elements
+Elements are present in the body either as ions or in combination with other elements or compounds such as proteins, lipids, carbohydrates or part of the structural units of the body.
+Besides the four elements C, H, N, O, which are present in common organic compounds, some other elements are of biological importance to living organisms. These elements are known as minerals and can be grouped into beneficial and toxic. The beneficial minerals are divided into macro minerals and micro minerals (trace elements).
+1. Macro minerals: These minerals are required in large quantity. They include Na⁺, Ca²⁺, K⁺, Mg²⁺, Cl⁻, P⁵⁺, S²⁻.
+These minerals are necessary for blood clotting.
+Ca²⁺ helps in muscle contraction, bones and teeth formation.
+K⁺ helps in muscle contraction.
+Na⁺ is essential for the proper functioning of mammalian tissues. It helps to carry electrical impulses to other cells from the brain.
+Phosphorus, P⁵⁺, as part of Adenosine triphosphate (ATP) plays an important role in the transfer of energy between chemically reacting molecules. It also helps in bones and teeth formation.
+Mg²⁺ regulates muscle and nerve function, blood sugar levels and blood pressure.
+Sulphur, S²⁻, as one of the most abundant elements in the body protects cells from damage that can lead to serious diseases such as cancers.
+Cl⁻ is the main source of HCl formation which is the stomach acid needed for digestion.
+2. Micro minerals: These are Fe, Zn, Cu, Ni, Mo, Co, Se, I, Cr. They are known as trace elements.
+Fe helps in the formation of haemoglobin, a protein in red blood cells which carries oxygen from the lungs to all parts of the body.
+Iodine, I, is very important in controlling all the metabolic processes in the body and used in the treatment of goitre, a disease resulting from Iodine deficiency.
+Cu is needed for making energy, maintaining nervous and immune systems and for brain development.
+3. Toxic Elements: These elements are very toxic and harmful to health. These include Pb, Al, Hg, and Cd.
+2.12 CHEMICAL COMBINATION
+The rare gases are very stable. The tendency of the other elements is to try to attain this stable duplet or octet structure possessed by the rare gases. This is achieved during chemical combination. There are two main types of chemical combination: Electrovalent or ionic combination and covalent combination which is classed into ordinary and coordinate (dative) covalent combination.
+2.12.1. Electrovalent or Ionic Combination: In electrovalent or ionic combination, there is a transfer of electrons from metallic atom to a non-metallic atom. It results in the formation of positive and negative ions, which are held together by strong electrostatic forces of attraction.
+
+b. Coordinate Covalent Combination: Coordinate covalent combination is also known as dative covalent combination. Like the ordinary covalent combination, there is a sharing of electrons. But, unlike the ordinary covalent bond in which the shared pair is contributed equally by the two participating atoms, the pair in the dative covalent bond is donated by only one of the participants. Such a pair of electrons is called the lone pair. Thus, one of the reactants in a coordinate covalent combination must have a lone pair.
+Ammonia and water molecules possess lone pairs and so readily enter into coordinate covalent combination.
+Example:
+Formation of ammonium ion NH₃ + H⁺ → NH₄⁺
+(Diagrammatic representation showing Lone pair + H⁺ → Ammonium ion with Shared pair and Lone pair)
+Formation of hydroxonium ion. H⁺ + H₂O → H₃O⁺
+(Diagrammatic representation showing H₂O + H⁺ → [H:O:H]⁺ coordinate covalent bond)
+
+Note:
+CH₃COOH and HCl are parent acids because they donate a proton to NH₃ and H₂O
+NH₃ and H₂O are parent bases because they accept proton from acids
+CH₃COO⁻ and Cl⁻ are conjugate bases because they accept proton, H from NH₄⁺ and H₃O⁺
+NH₄⁺ and H₃O⁺ are conjugate acids because they donate proton, H to CH₃COO⁻ and Cl⁻
+Gilbert Lewis (1923) defined an acid as a substance that accepts a pair of electrons from another substance. It is an electron pair acceptor.
+(Diagram showing Base + acid → ammonium ion)
+(Handwritten: H₂O + H⁺ → because water has 2 lone pairs)
+3.0.1. Classes of Acids There are two classes of acids: 1. Organic Acids: These occur as natural products in plants or animal materials. Examples are:
+Organic Acid
+Source
+Ethanoic acid
+Vinegar
+Lactic acid
+Milk
+Citric acid
+Lime, lemon
+Amino acid
+Proteins
+Fatty acid
+Fats and oils
+Ascorbic acid (Vit C)
+Oranges
+
+2. Inorganic Acids: These are prepared from mineral elements or organic matter. These are manmade acids which can be synthesised in the laboratory. Examples are HCl, H₂SO₄, HNO₃, H₂CO₃ etc.
+3.0.2. Types of Acids 1. Strong Acids: Strong acids ionize completely in water to give hydrogen ions, H⁺ and anions. The concentration of H⁺ is very high in strong acid solution. Examples are:
+
+3.0.5. Chemical Properties of Acid 1. Reaction with metals: Acids react with metals such as Zn, Fe, Mg to liberate hydrogen gas, H₂. 2HCl(aq) + Zn(s) → ZnCl₂(aq) + H₂(g) H₂SO₄(aq) + Mg(s) → MgSO₄(aq) + H₂(g)
+(Handwritten: 4 HCl + Na₂CO₃ → NaCl + H₂)
+2. Reaction with Bases: Acids react with bases to form salts and water. HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
+3. Reaction with Trioxocarbonate (iv): Acids react with trioxocarbonate (iv) to liberate carbon (iv) oxide, CO₂. (Handwritten: STEP1) write out correct formula / 3 H₂ + O₂ → H₂O (combining equal equation step2) 2HCl(aq) + Na₂CO₃ → 2NaCl(aq) + H₂O(l) + CO₂(g) H₂SO₄(aq) + K₂CO₃ → 2K₂SO₄(aq) + H₂O(l) + CO₂(g)
+3.0.6. Preparation of Acids
+Direct Combination of composite elements H₂(g) + Br₂(g) → HBr(g)
+Dissolution of acid anhydride in water NO₂ + H₂O → HNO₃ + HNO₂ SO₃ + H₂O → H₂SO₄
+(Handwritten: An acid anhydride is a compound that forms an acid when it reacts with water / Acid anhydride to an acid, they contain water)
+3.0.7. Uses of Acids Acids are useful chemicals which are used in industries to produce other consumer chemical such as fertilizers, detergent, and drugs. They are also used in industrial processes as drying agents, oxidizing agents, and catalysts.
+(Handwritten: ions oxide / Fe₂O₃)
+The table below shows the uses of some acids:
+Acid
+Uses
+HCl
+1. Used for the removal of rust and stain
+
+
+2. Used by industries to make chemicals
+H₂SO₄
+1. Used as drying and dehydrating agents
+
+
+2. Used as an electrolyte in lead-acid accumulators
+
+
+3. Used by industries to produce chemicals
+HNO₃
+Used for making fertilizers and explosives
+Boric acid, H₃BO₃
+Used as a mild antiseptic and germicide
+
+(Handwritten notes: Balancing a chemical equation means making sure the number of atoms of each element is equal to both sides / tatanic / "An" = without, hydrous = water)
+
+Bronsted-Lowry (1923) defined a base as a substance that accept proton from an acid. It is a proton acceptor. CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺
+Gilbert Lewis (1923) defined a base as a substance that donates an unshared pair electron to another species with which the electrons can be share. It is unshared pair electron donor.
+(Diagram: Base + acid → ammonium ion)
+3.1.1. Types of Bases 1. Strong Bases: These are bases that ionize completely in aqueous solutions to produce negatively charged OH⁻ (hydroxide ions) and positively charged metallic ions. All alkalis of group one metals are strong bases e.g., NaOH, KOH, LiOH etc. 2. Weak Bases: These are bases that ionize slightly in aqueous solutions. Examples are NH₃, Ca(OH)₂, AL(OH)₃, NH₄OH, Hydrazine (N₂H₂), and Mg(OH)₂. (Handwritten: Weak base ionize partially)
+3.1.2. Physical Properties of Bases/Alkalis
+Alkalis have a bitter taste
+Alkalis are soapy to the touch
+Alkalis turn red litmus paper blue
+Concentrated alkalis are corrosive
+They have a pH range greater than 7.0.
+3.1.3. Chemical Properties of Bases/Alkalis 1. Reaction with Acid: All bases react with acids to form salts and water only. NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)
+2. Reaction with ammonium salts: Alkalis react with ammonium salts in the presence of heat to generate ammonia gas. This reaction can be used as a test for alkalis. Ca(OH)₂(aq) + NH₄Cl(aq) → CaCl₂(aq) + 2H₂O(l) + 2NH₃(g)
+3.1.4. Uses of Bases/Alkalis Alkalis are used in the industries for manufacture of soap, papers, and glass. Some alkalis are also used to soften hard water. The table below shows the uses of some alkalis:
+
+
+Alkali
+Uses
+NaOH
+Used in the manufacture of soap, plastic and paper
+KOH
+1. Used in producing liquid soap
+
+
+2. Used in dyeing and electroplating
+Ca(OH)₂
+1. Used in the manufacture of cement and plaster
+
+
+2. Used in neutralizing acidic soil
+Mg(OH)₂
+1. Used in the manufacture of tooth paste
+
+
+2. Used as a laxative and antacid (aiding digestion and preventing constipation).
+Aqueous ammonia, NH₃
+1. Used for bleaching cloth
+
+
+2. Used as a detergent
+
+3.1.5. Relevance of Bases in Nursing Practice
+Understanding bases is important when administering antacids like magnesium hydroxide, Mg(OH)₂ which are used to neutralize excess stomach acid.
+Nurses can educate patients about the importance of maintaining a healthy acid-base balance, particularly those with chronic conditions.
+Bases are needed for digestion of food and some forms of energy production.
+Bases maintain and regulate the pH value of the body fluids within specific range and are sources of electrolytes.
+A strong understanding of acids and bases is essential for nurses to provide safe, effective, and evidence-based patient care. It allows them to assess, manage, and prevent complications related to acid-base imbalances and to administer medications and treatments effectively.
+3.2. pH SCALE
+The pH scale is a number scale from 0 to 14. It tells us how acidic or alkaline an aqueous solution is. It indicates the relationship between hydrogen ions concentration and hydroxide ions concentration in a solution. It is the way of expressing the strength of acids and bases. The pH scale is used to classify solutions as acidic, alkaline or neutral.
+Neutral solutions are exactly pH 7.
+Acidic solutions have pH values less than 7. The closer to pH 0, the more acidic a solution is.
+Alkaline solutions have pH values more than 7. The closer to pH 14, the more alkaline a solution is.
+
+NH₄Cl(aq) + H₂O(l) ⇌ NH₄OH(aq) + HCl(aq) CuSO₄(aq) + 2H₂O(l) ⇌ Cu(OH)(aq) + H₂SO₄(aq)
+In the above reaction, strong acids and weak bases are produced; their solutions turn blue litmus paper red. In general, salts formed from strong acids and weak bases hydrolyze in water to form acidic solution. Salts formed from weak acids and strong bases hydrolyze in water to form alkaline solutions in water turn red litmus paper blue. Examples are:
+Na₂CO₃(aq) + H₂O(l) ⇌ NaOH(aq) + H₂CO₃(aq) K₂CO₃(aq) + H₂O(l) ⇌ KOH(aq) + H₂CO₃(aq) CH₃COONa(aq) + H₂O(l) ⇌ CH₃COOH(aq) + NaOH(aq)
+3.4.1. Importance of Hydrolysis of salt
+The hydrolysis of salt helps maintain constant pH range, which is essential for proper bodily function. In a weak acid/its salt system, the salt hydrolyses to release hydroxide ions into the solution when the solution is made acidic. When the pH is high the weak acid component brings the system would be ineffective. If it were to be an acid/base system neutralization reaction would have taken place and the system would be ineffective.
+Salts that hydrolyse to form alkaline solutions are used as antacids though they are not bases, e.g., sodium bicarbonate.
+Salts that hydrolyse to form alkaline medium are used as alkalinizers, e.g., potassium citrate. They can also be used in acidosis.
+Salt hydrolysis influences fluid and electrolyte balance, which is critical in patient care.
+3.5. VOLUMETRIC ANALYSIS
+One important area of chemistry is the analysis of substances to determine their composition, either qualitatively or quantitatively. Qualitative analysis deals with the identification of the elements or compounds that are present in a sample of a given substance. Quantitative analysis deals with calculating the amount or quantity of an element or compound present in a given sample.
+There are two types of quantitative analysis, namely: volumetric analysis and gravimetric analysis. Volumetric analysis is based on volume measurements to determine the amount f solute in a given solution while gravimetric analysis is based on direct mass measurement of the substance.
+3.5.1. Titration Titration is a method employed in volumetric analysis by reacting carefully measured volume of a solution of a known concentration with a solution of unknown concentration until the chemical reaction between the two is completed. This is shown by a colour change in the resulting solution or in an added indicator.
+Terminologies
+Standard Solution: This is a solution of a known concentration.
+End Point: This is a point which indicates that a chemical reaction is completed.
+
+| Tartaric acid | Used in baking soda, soft drinks and health salts | | Acetic acid, CH₃COOH | 1. Used in preserving food | | | 2. Used in dying silk and other textiles | | Fatty acids | Used in the manufacture of soap | | Citric acid | Used in making fruit juice |
+3.0.8. Relevance of Acids in Nursing Practice
+Nurses play a vital role in maintaining acid-base balance, which is crucial for overall patient health and well-being. By understanding the principles of acid-base balance and utilizing their knowledge in clinical practice, nurses can effectively assess, monitor, and manage patients with acid-base imbalances, ensuring optimal patient outcomes.
+Every time food is digested, acids are at work in the digestive system. Acid is needed for digestion and some forms of energy production.
+Nurses educate patients and their families about acid-base balance, its importance, and potential causes of imbalances, empowering them to make informed decisions about their health. (Handwritten: pH = 1.35 - 7.45)
+Acids maintain or regulate the pH value of the body fluids within specific range and are sources of electrolytes.
+Some organic acids such as fatty acid functions in the formation of healthy cell membranes, development of brain and nervous system, hormone production, regulation of blood clotting and blood pressure.
+Lactic acid helps in cell respiration, glucose production and molecule signalling. This acid is also present in human sweat.
+Citric acid helps in the treatment or prevention of kidney stone.
+Amino acid helps in the synthesis of body protein.
+Acetic acid reduces blood sugar levels, promote weight loss and control blood pressure. it is also present in human sweat.
+3.1. BASES AND ALKALIS
+The term base is used to describe substances that turn blue litmus paper red and neutralize an acid in aqueous solution. It has a pH range greater than 7.0 to 14.0 and has a bitter taste. A base is also known as an oxide or hydroxides of metals e.g., CuO, Na₂O, MgO, K₂O, NaOH, Ca(OH)₂ etc.
+A soluble hydroxide is known as an alkali. An alkali is a basic hydroxide which is soluble in water e.g., NaOH, KOH, Ca(OH)₂. Many basic hydroxide like Cu(OH)₂ and Al(OH)₃ are insoluble in water.
+Arrhenius (1884) defined a base as a substance that produces hydroxide ions, OH⁻ when dissolved in water. NaOH ⇌ Na⁺ + OH⁻ KOH ⇌ K⁺ + OH⁻
+(Handwritten notes: Acid has a sour taste / Acid turn red litmus paper blue / A base can be defined as oxide of metal / Arrhenius / Zn O, Al₂O₃ / A base is also hydroxide of metal / not a hydroxide of metal are soluble in / anhydro that / Hydroxide that are soluble in water are called Alkalis)
+
+That completes the full text extraction from all 20 images. This appears to be a nursing chemistry textbook covering introductory chemistry, matter, separation techniques, chemical bonding, acids, bases, and volumetric analysis.
+
+
+Here is the extracted text from all the images:
+
+Page 18 — 3.0.5. Chemical Properties of Acid
+1. Reaction with metals: Acids react with metals such as Zn, Fe, Mg to liberate hydrogen gas, H₂. 2HCl(aq) + Zn(s) → ZnCl₂(aq) + H₂(g) H₂SO₄(aq) + Mg(s) → MgSO₄(aq) + H₂(g)
+2. Reaction with Bases: Acids react with bases to form salts and water. HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)
+3. Reaction with Trioxocarbonate (iv): Acids react with trioxocarbonate (iv) to liberate carbon (iv) oxide, CO₂. 2HCl(aq) + Na₂CO₃ → 2NaCl(aq) + H₂O(l) + CO₂(g) H₂SO₄(aq) + K₂CO₃ → 2K₂SO₄(aq) + H₂O(l) + CO₂(g)
+3.0.6. Preparation of Acids
+Direct Combination of composite elements H₂(g) + Br₂(g) → HBr(g)
+Dissolution of acid anhydride in water NO₂ + H₂O → HNO₃ + HNO₂ SO₃ + H₂O → H₂SO₄ An acid anhydride is a compound that forms an acid when it reacts with water.
+3.0.7. Uses of Acids Acids are useful chemicals which are used in industries to produce other consumer chemicals such as fertilizers, detergent, and drugs. They are also used in industrial processes as drying agents, oxidizing agents, and catalysts. The table below shows the uses of some acids:
+Acid
+Uses
+HCl
+1. Used for the removal of rust and stain; 2. Used by industries to make chemicals
+H₂SO₄
+1. Used as drying and dehydrating agents; 2. Used as an electrolyte in lead-acid accumulators; 3. Used by industries to produce chemicals
+HNO₃
+Used for making fertilizers and explosives
+Boric acid, H₃BO₃
+Used as a mild antiseptic and germicide
+
+
+Page 19
+Acid
+Uses
+Tartaric acid
+Used in baking soda, soft drinks and health salts
+Acetic acid, CH₃COOH
+1. Used in preserving food; 2. Used in dying silk and other textiles
+Fatty acids
+Used in the manufacture of soap
+Citric acid
+Used in making fruit juice
+
+3.0.8. Relevance of Acids in Nursing Practice
+Nurses play a vital role in maintaining acid-base balance, which is crucial for overall patient health and well-being. By understanding the principles of acid-base balance and utilizing their knowledge in clinical practice, nurses can effectively assess, monitor, and manage patients with acid-base imbalances, ensuring optimal patient outcomes.
+Every time food is digested, acids are at work in the digestive system. Acid is needed for digestion and some forms of energy production.
+Nurses educate patients and their families about acid-base balance, its importance, and potential causes of imbalances, empowering them to make informed decisions about their health.
+Acids maintain or regulate the pH value of the body fluids within specific range and are sources of electrolytes.
+Some organic acids such as fatty acid functions in the formation of healthy cell membranes, development of brain and nervous system, hormone production, regulation of blood clotting and blood pressure.
+Lactic acid helps in cell respiration, glucose production and molecule signalling. This acid is also present in human sweat.
+Citric acid helps in the treatment or prevention of kidney stone.
+Amino acid helps in the synthesis of body protein.
+Acetic acid reduces blood sugar levels, promote weight loss and control blood pressure. it is also present in human sweat.
+3.1. BASES AND ALKALIS The term base is used to describe substances that turn blue litmus paper red and neutralize an acid in aqueous solution. It has a pH range greater than 7.0 to 14.0 and has a bitter taste. A base is also known as an oxide or hydroxides of metals e.g., CuO, Na₂O, MgO, K₂O, NaOH, Ca(OH)₂ etc.
+A soluble hydroxide is known as an alkali. An alkali is a basic hydroxide which is soluble in water e.g., NaOH, KOH, Ca(OH)₂. Many basic hydroxide like Cu(OH)₂ and Al(OH)₃ are insoluble in water.
+Arrhenius (1884) defined a base as a substance that produces hydroxide ions, OH⁻ when dissolved in water. NaOH ⇌ Na⁺ + OH⁻ KOH ⇌ K⁺ + OH⁻
+
+Page 20
+Brønsted-Lowry (1923) defined a base as a substance that accept proton from an acid. It is a proton acceptor. CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺
+Gilbert Lewis (1923) defined a base as a substance that donates an unshared pair electron to another species with which the electrons can be share. It is unshared pair electron donor. [Diagram of H–N: (Base) + H⁺ (acid) → [H–N→H]⁺]
+3.1.1. Types of Bases 1. Strong Bases: These are bases that ionize completely in aqueous solutions to produce negatively charged OH⁻ (hydroxide ions) and positively charged metallic ions. All alkalis of group one metals are strong bases e.g., NaOH, KOH, LiOH etc. 2. Weak Bases: These are bases that ionize slightly in aqueous solutions. Examples are NH₃, Ca(OH)₂, AL(OH)₃, NH₄OH, Hydrazine (N₂H₂), and Mg(OH)₂.
+3.1.2. Physical Properties of Bases/Alkalis
+Alkalis have a bitter taste
+Alkalis are soapy to the touch
+Alkalis turn red litmus paper blue
+Concentrated alkalis are corrosive
+They have a pH range greater than 7.0.
+3.1.3. Chemical Properties of Bases/Alkalis 1. Reaction with Acid: All bases react with acids to form salts and water only. NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l)
+2. Reaction with ammonium salts: Alkalis react with ammonium salts in the presence of heat to generate ammonia gas. This reaction can be used as a test for alkalis. Ca(OH)₂(aq) + NH₄Cl(aq) → CaCl₂(aq) + 2H₂O(l) + 2NH₃(g)
+3.1.4. Uses of Bases/Alkalis Alkalis are used in the industries for manufacture of soap, papers, and glass. Some alkalis are also used to soften hard water. The table below shows the uses of some alkalis:
+
+Page 21
+Alkali
+Uses
+NaOH
+Used in the manufacture of soap, plastic and paper
+KOH
+1. Used in producing liquid soap; 2. Used in dyeing and electroplating
+Ca(OH)₂
+1. Used in the manufacture of cement and plaster; 2. Used in neutralizing acidic soil
+Mg(OH)₂
+1. Used in the manufacture of tooth paste; 2. Used as a laxative and antacid (aiding digestion and preventing constipation)
+Aqueous ammonia, NH₃
+1. Used for bleaching cloth; 2. Used as a detergent
+
+3.1.5. Relevance of Bases in Nursing Practice
+Understanding bases is important when administering antacids like magnesium hydroxide, Mg(OH)₂ which are used to neutralize excess stomach acid.
+Nurses can educate patients about the importance of maintaining a healthy acid-base balance, particularly those with chronic conditions.
+Bases are needed for digestion of food and some forms of energy production.
+Bases maintain and regulate the pH value of the body fluids within specific range and are sources of electrolytes.
+A strong understanding of acids and bases is essential for nurses to provide safe, effective, and evidence-based patient care. It allows them to assess, manage, and prevent complications related to acid-base imbalances and to administer medications and treatments effectively.
+3.2. pH SCALE
+The pH scale is a number scale from 0 to 14. It tells us how acidic or alkaline an aqueous solution is. It indicates the relationship between hydrogen ions concentration and hydroxide ions concentration in a solution. It is the way of expressing the strength of acids and bases. The pH scale is used to classify solutions as acidic, alkaline or neutral.
+Neutral solutions are exactly pH 7.
+Acidic solutions have pH values less than 7. The closer to pH 0, the more acidic a solution is.
+Alkaline solutions have pH values more than 7. The closer to pH 14, the more alkaline a solution is.
+
+Page 22
+[pH Scale diagram from 0–14, showing increasingly acidic on the left and increasingly basic on the right, with neutral at 7]
+3.2.1. Importance of pH value in Nursing All fluids in the body have their pH value ranges. Deviations from these can disrupt physiology or is a sign of disease. Blood pH range is 7.35 to 7.45. Deviations are known as acidosis and alkalosis respectively.
+An acidic medium is required for proper digestion of food in the stomach. Alkaline medium is needed in the small intestine for proper digestion and absorption. Excessive acid in the stomach can lead to ulcer. Seminal fluid is alkaline that protects spermatozoa in the highly acidic vagina otherwise they die. Substances that increase the pH of the vagina can lead to infections.
+pH value is crucial for understanding and maintaining the body's acid-base balance, which is essential for various physiological functions and wound healing.
+Monitoring and managing pH levels are vital for diagnosing, treating, and preventing complications related to various health conditions.
+pH is crucial for wound healing. pH influences the activity of enzymes crucial for wound healing, such as proteases, which can be impaired in chronic wounds.
+pH levels guide fluid and electrolyte management
+pH values regulate the blood temperature
+Monitoring of patient condition. Regular pH monitoring, especially in wounds, can provide valuable insights into the healing process and help prevent complications.
+pH values are important in water purification and sewage treatment.
+Blood pH measurements are used to diagnose various conditions, including diabetic ketoacidosis, respiratory failure, and kidney disease
+Understanding pH allows for treatment and targeted interventions, such as administering bicarbonate for acidosis or adjusting ventilation for respiratory issues.
+3.3. SALTS
+Salt refers to chemical compound formed by replacing the hydrogen ions, H⁺ in an acid with metallic or ammonium ions. It is the only product formed besides water when an acid reacts with a base. Thus, a salt is composed of positively charged metallic or ammonium ions and negatively charged ions. The salt has a net charge of zero since the opposite charges are balanced.
+3.3.1. Properties of Salts 1. Efflorescence: Some salts when exposed to the atmosphere lose all or part of their water of crystallization to form a lower dehydrate or anhydrous salt. E.g., washing soda (Na₂CO₃.10H₂O), Epsom salt (MgSO₄.7H₂O), Glauber's salt (Na₂SO₄.10H₂O).
+2. Deliquescence: These are salts or compounds that absorb a large amount of water on exposure to the atmosphere to form a solution. Examples include: KOH, NaOH, FeCl₃, CaCl₂, MgCl₂, and P₂O₅.
+
+Page 23
+3. Hygroscopy: These are salts or compounds that absorb moisture on exposure to the atmosphere but not enough to form a solution. Examples include: NaCl, NaNO₃, KNO₃, KCl, CaO, CaO, MgO and H₂SO₄.
+4. Drying agents: These are substances that have a strong affinity for moisture or water. They may be either hygroscopic or deliquescent. They are usually used to dry gases in the laboratory. Examples are H₂SO₄, CaCl₂, CaO etc.
+5. Decrepitation: This is the cracking noise produced when certain chemical compounds are heated. Example Pb(NO₃)₂.
+3.3.2. Types of Salts 1. Normal Salt: Normal salts are formed when all the replaceable hydrogen ions, H⁺ in acids have been completely replaced by metallic ions. HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) H₂SO₄(aq) + ZnO(s) → ZnSO₄(aq) + H₂O(l)
+Normal salts are neutral to litmus. However, a few normal salts such as Na₂CO₃, AlCl₃, and Na₂SO₄ will undergo hydrolysis in water to give an acidic or alkaline medium.
+2. Acid Salts: Acid salts are formed when the replaceable hydrogen ions, H⁺ in acids are only partially replaced by a metal. They are produced only by acids containing more than one replaceable hydrogen ion, H⁺. Acid salts result when there is an insufficient supply of metallic ions to replace all the replaceable hydrogen ions, H⁺ in the acid. H₂SO₄(aq) + KOH(aq) → KHSO₄(aq) + H₂O(l)
+An acid salt still contains replaceable hydrogen ions, H⁺ and has acidic properties. In the presence of excess metallic ions, the remaining replaceable hydrogen ions, H⁺ in the acid become replaced converting the acid salt to normal salt. Examples are NaHCO₃, NaHSO₄, KHSO₄. KHSO₄(aq) + KOH(aq) → K₂SO₄(aq) + H₂O(l)
+3. Basic Salts: Basic salts contain hydroxide ions, OH⁻. They occur when there is an insufficient supply of acid which is needed for the complete neutralization of the base. Basic salts have the properties of a base, e.g., a basic salt will turn red litmus blue and will react with excess acid to form a normal salt. Ca(OH)₂(aq) + HCl(aq) → Ca(OH)Cl(aq) + H₂O(l) Ca(OH)Cl(aq) + HCl(aq) → CaCl₂(aq) + H₂O(l)
+Other examples of basic salts include Zn(OH)Cl, Mg(OH)NO₃ etc.
+4. Double salts: These are salts which ionize to produce three different types of ions in solution. Two of these ions are positively charged, while the other is negatively charged. When a solution containing a mixture of salt is cooled, the least soluble salt crystallizes out first. There are cases in which mixtures of two simple salts (ions) when cooled will crystallize together to give a compound of two salts. This compound is called double salt. For example, a double salt which is called potassium alum formed when equimolar proportions of K₂SO₄ and Al₂(SO₄)₃ both dissolved in hot water and then allowed to cool crystallize together giving K⁺Al³⁺(SO₄)²⁻.12H₂O
+
+Page 24
+(Aluminium potassium tetraoxosulphate (vi)-hexadecahydrate). Other examples include: Ammonium iron (ii) tetraoxosulphate (vi)- hexahydrate, (NH₄)₂Fe(SO₄)₂.6H₂O, Chrome alum or chromium (iii) potassium tetraoxosulphate (vi)- dodecahydrate, K⁺Cr³⁺(SO₄)²⁻.12H₂O.
+Complex Salts: These are formed by the formation of a new ion called complex ion. Examples include tetra amine copper (ii) ion, [Cu(NH₃)₄]²⁺ which can be prepared by mixing together CuSO₄ solution and NH₄OH solution. Other examples include Potassium hexacyanoferrate (ii), K₄Fe(CN)₆.
+3.3.3. Uses of Salts
+Salts are used in the manufacture of various chemicals chlorine gas, caustic soda.
+Salts can be used in water softening and purification processes.
+Salts can be used in the production of fertilizers.
+Salt is used to preserve meats and other foods.
+Salt enhances flavour in food.
+Salt is used to melt ice and snow on roads and walkways.
+3.3.4. Application of Salts in Nursing Practice
+Salt is used in maintaining fluid and electrolyte balance. Sodium chloride (NaCl), commonly known as table salt, is crucial for fluid and electrolyte balance, and is used in IV solutions to replenish lost fluids and electrolytes.
+Salts are a key component of oral rehydration solutions, helping to replace lost fluids and electrolytes, especially in cases of diarrhoea and vomiting.
+Saline solutions (saltwater) are used to cleanse wounds, remove debris, and promote healing.
+Normal salts help the body to conduct nerve impulses, contract and relax muscles, and maintain the proper balance of water and minerals.
+Salts maintain the pH of the body fluids within specific range and are sources of electrolytes.
+Salts are used as antacids and laxatives for easy digestion of foods.
+Salts are importance in the prevention of conditions arising from deficiency of important minerals, e.g., ionized salt is used to prevent iodine deficiency. Iodine is a trace micronutrient that is essential for the metabolic path way of the human body, development of brain tissue, maturation of the central nervous system and treatment of goitre. It is very essential for pregnant women.
+3.4. HYDROLYSIS OF SALT Hydrolysis is the reaction of a salt with water to form a solution which is either acidic or basic. Normal salts such as NaCl, KNO₃ when dissolved in water, the solution remains neutral. These salts are formed from strong acids and strong bases.
+However, some salts when dissolved in water produce solutions that are not neutral. These solutions may be either acidic or alkaline. Examples are: 2AlCl₃(aq) + 6H₂O(l) ⇌ 2Al(OH)₃(aq) + 6HCl(aq)
+
+Page 25
+NH₄Cl(aq) + H₂O(l) ⇌ NH₄OH(aq) + HCl(aq) CuSO₄(aq) + 2H₂O(l) ⇌ Cu(OH)₂(aq) + H₂SO₄(aq)
+In the above reaction, strong acids and weak bases are produced, their solutions turn blue litmus paper red. In general, salts formed from strong acids and weak bases hydrolyze in water to form acidic solution. Salts formed from weak acids and strong bases hydrolyze in water to form alkaline solution. Examples are: Na₂CO₃(aq) + H₂O(l) ⇌ NaOH(aq) + H₂CO₃(aq) K₂CO₃(aq) + H₂O(l) ⇌ KOH(aq) + H₂CO₃(aq) CH₃COONa(aq) + H₂O(l) ⇌ CH₃COOH(aq) + NaOH(aq)
+3.4.1. Importance of Hydrolysis of salt
+The hydrolysis of salt helps maintain constant pH range, which is essential for proper bodily function. In a weak acid/its salt system, the salt hydrolyses to release hydroxide ions into the solution when the solution is made acidic. When the pH is high the weak acid component brings it down. If it were to be an acid/base system neutralization reaction would have taken place and the system would be ineffective.
+Salts that hydrolyse to form alkaline solutions are used as antacids though they are not bases, e.g., sodium bicarbonate.
+Salts that hydrolyse to form alkaline medium are used as alkalinizers, e.g., potassium citrate. They can also be used in acidosis.
+Salt hydrolysis influences fluid and electrolyte balance, which is critical in patient care.
+3.5. VOLUMETRIC ANALYSIS One important area of chemistry is the analysis of substances to determine their composition, either qualitatively or quantitatively. Qualitative analysis deals with the identification of the elements or compounds that are present in a sample of a given substance. Quantitative analysis deals with calculating the amount or quantity of an element or compound present in a given sample.
+There are two types of quantitative analysis, namely: volumetric analysis and gravimetric analysis. Volumetric analysis is based on volume measurements to determine the amount of solute in a given solution while gravimetric analysis is based on direct mass measurement of the substance.
+3.5.1. Titration Titration is a method employed in volumetric analysis by reacting carefully measured volume of a solution of a known concentration with a solution of unknown concentration until the chemical reaction between the two is completed. This is shown by a colour change in the resulting solution or in an added indicator.
+Terminologies
+Standard Solution: This is a solution of a known concentration.
+End Point: This is a point which indicates that a chemical reaction is completed.
+
+Page 26
+Indicators: Indicators are weak organic acids or bases which will produce different colours in solution according to hydrogen ion, H⁺ concentration in that solution, e.g., methyl orange, phenolphthalein etc.
+Concentration: This is the amount of solute in 1 dm³ or 1000 cm³ or 1 litre of the solution. It can be expressed in g/dm³ or mol/dm³.
+Molar concentration: This is the concentration of solute in 1 dm³ of the solution. It can be expressed in mol/dm³.
+Molarity: This is the number of moles of solute in 1 dm³ of the solution.
+Types of Titrations
+Acid against base
+Acid against trioxocarbonate
+Oxidizing agents against reducing agents (Redox titration)
+Precipitation titration
+3.5.1.1 Acid – Base Titration Some materials used during Acid – base titration include: weighing bottle, chemical balance, pipette, burette, retort stand, funnel, filter paper, white tile, standard volumetric flask, conical flask, beaker, litmus paper etc.
+Common indicators used in Acid – Base Titration
+Titration
+Example
+Indicator
+Strong acid and strong base
+HCl + NaOH
+Any indicator
+Weak acid and strong base
+CH₃COOH + NaOH
+Phenolphthalein
+Strong acid and weak base
+HCl + NH₃
+Methyl orange
+Weak acids and weak base
+CH₃COOH + NH₃
+Any indicator
+
+Colour Changes of some Indicators
+Indicator
+pH range
+Acid
+Base
+At end point
+Litmus
+5.0 – 8.0
+Red
+Blue
+Purple
+Methyl orange
+2.9 – 4.6
+Pink
+Yellow
+Orange
+Phenolphthalein
+8.3 – 10.0
+Colourless
+Pink
+Colourless
+Methyl red
+4.4 – 6.3
+Red
+Yellow
+Orange
+
+
+Page 28
+Non-electrolytes: Non-electrolytes do not conduct electricity. They do not dissociate or ionize. Most organic compounds are non-electrolytes. E.g., urea, ethanol, benzene, ether, CHCl₃, CCl₄, etc.
+Electrodes: These are conductors in the form of wires, rods or plates through which an electric current enters or leaves the electrolyte.
+Anode: This is the positive electrode by which conventional current enters the electrolyte or by which electrons leave the electrolyte. It is joined to the positive terminal of the electric supply. Oxidation (loss of electrons) occurs at the anode.
+Cathode: This is the negative electrode by which the conventional current leaves the electrolyte or by which electrons enter the electrolyte. It is joined to the negative terminal of the battery. Reduction (gain of electrons) takes place at the cathode.
+Electrolytic Cell: This is an assembly of two electrodes in an electrolyte, and it is used for the electrolysis of a substance.
+[Diagram of A Simple Electrolytic Cell showing D.C. Source, Ammeter, Anode, Cathode]
+4.0.2. Ionic Theory The theory was first presented by Arrhenius to explain electrolysis. The theory proposed that:
+When an electrolyte is dissolved in water, some, if not all, of the molecules of the substance dissociate into freely moving ions.
+The metallic, ammonium ions and hydrogen ions are positively charged while the non-metallic ions and hydroxide ions are negatively charged.
+The number of electrical charges carried by an ion is equal to the valency of the corresponding atom or group.
+Due to the electronic charges carried by these ions, their properties are quite different from those of their corresponding atoms which are electrically neutral.
+The current through the electrolyte is carried by the movement of ions to the electrodes, and not by a flow of electrons in the electrolyte.
+
+Page 29
+4.0.3. Mechanism of Electrolysis
+[Two diagrams: (a) Random movement of ions in an electrolyte; (b) Migration of ions when current is passed, showing Anode, Electrolyte, Cathode]
+When an electrolyte is dissolved in water, if not all, some of the molecule of the substance dissociate into freely moving charged particles called ions. When an electric current is passed through the solution, the free ions lose their random movement. The positive ions become attracted to the cathode (negative electrode) and become discharged (i.e., they gain electrons and then reduced). They negative ions (anions) move towards the anode (positive electrode) and become discharged (i.e., they lost their electrons and then oxidized).
+4.0.4. Preferential Discharge of Ions The discharge of ions is governed by three factors:
+Position of ions in the electrochemical series
+The concentration of the ions in the electrolyte
+The nature of the electrode.
+1. Position of Ions in the Electrochemical Series: If there is more than one cation in the electrolyte, the cation which is lower in the electrochemical series (less electropositive) will be discharged in preference to the ions higher in the series (more electropositive). For example, a solution that has H⁺ and Na⁺, H⁺ will be discharged first. An anion which is higher in the series (less electronegative) is discharged in preference to another which is lower down the series (more electronegative). E.g., OH⁻ is discharged in preference to SO₄²⁻.
+Relative Position of Ions in the Electrochemical Series Cations: K⁺ Na⁺ Mg²⁺ Al³⁺ Zn²⁺ Fe²⁺ Sn²⁺ Pb²⁺ H⁺ Cu²⁺ Hg²⁺ Ag⁺ Au³⁺ → Decreasing Electropositivity
+
+Page 30
+Anions: OH⁻ I⁻ Br⁻ Cl⁻ NO₃⁻ SO₄²⁻ F⁻ → Increasing Electronegativity
+2. Concentration of Ions: If other conditions are equal, increasing the concentration tends to promote its discharge from solution. The influence of concentration, however, is effective only when the two competing ions are closely positioned in the electrochemical series. The effect of concentration becomes less important as the positions of the competing ions become further apart in the series. For instance, in a solution containing K⁺, H⁺, OH⁻ and Cl⁻, though the concentration of K⁺ is higher, H⁺ will be discharged because they are positioned far apart. But in the case of OH⁻ and Cl⁻, Cl⁻ will be discharged because of its concentration. This is because their relative positions are not far apart.
+3. Nature of Electrodes: Electrodes which take no part in the electrolytic reaction are described as inert electrodes. Inert electrodes do not influence ionic discharge during electrolysis. Platinum (Pt) and Carbon (graphite) usually behave as inert electrode.
+Some electrodes have strong affinity for certain ions and may influence ionic discharge. For example, in the electrolysis of NaCl using Pt electrodes, H⁺ is preferentially discharged. If a Mercury (Hg) cathode is used as an electrode, Na⁺ instead of H⁺ will be discharged by associating with Hg to form sodium amalgam, Na/Hg.
+4.0.5. Some Examples of Electrolysis 1. Electrolysis of acidified water (H₂SO₄) using Pt electrode H₂O ⇌ 2H⁺ + OH⁻ H₂SO₄ ⇌ 2H⁺ + SO₄²⁻
+At the cathode: H⁺ migrate to the cathode, acquire electrons and become discharged as neutral H- atoms. These atoms combine in pairs to produce molecules of gaseous hydrogen, H₂. H⁺ + e⁻ → H H + H → H₂
+At the Anode: SO₄²⁻ and OH⁻ migrate to the anode. OH⁻ are preferentially discharged. Oxidation takes place where OH⁻ loses electron to become neutral OH group. Two OH groups combine to form one molecule of water and one atom of oxygen. Oxygen atom combine to form oxygen molecule. OH⁻ → OH + e⁻ OH + OH → H₂O + O O + O → O₂
+
+Page 31
+2. Electrolysis of brine, NaCl using Pt electrode. H₂O ⇌ 2H⁺ + OH⁻ NaCl ⇌ Na⁺ + Cl⁻
+At the cathode: Na⁺, H⁺ migrate to the cathode. H⁺ are preferentially discharged and gain electron to form neutral H – atoms. H – atoms combine to produce diatomic molecules. H⁺ + e⁻ → H H + H → H₂
+At the anode: OH⁻ and Cl⁻ migrate to the anode. OH⁻ is discharged preferentially where OH⁻ loses electron to become neutral OH group. Two OH groups combine to form H₂O molecule and one oxygen atom. O – atom combine to form O₂. OH⁻ → OH + e⁻ OH + OH → H₂O + O O + O → O₂
+3. Electrolysis of conc. NaCl using Pt electrode. H₂O ⇌ 2H⁺ + OH⁻ NaCl ⇌ Na⁺ + Cl⁻
+At the Cathode: Na⁺ and H⁺ migrate. H⁺ is preferentially discharged although the concentration of Na⁺ is far greater. Here, the great distance between the positions of Na⁺ and H⁺ in the series makes the effect of concentration less important. H⁺ + e⁻ → H H + H → H₂
+At the anode: OH⁻ and Cl⁻ migrate to the anode. Cl⁻ is preferentially discharged. The effect of concentration is important in this case because the positions of Cl⁻ and OH⁻ are close to one another in the series. Cl⁻ → Cl + e⁻ Cl + Cl → Cl₂
+Exercise Explain what happens at the cathode and anode during electrolysis of the following using Pt electrode:
+CuCl₂
+CuSO₄
+Conc. KCl
+
+Page 33
+N/B: Too high or low of electrolytes leads to electrolyte imbalance and it is caused by dehydration through vomiting, sweating or diarrhoea. The symptoms of electrolytes imbalance are fatigue, numbness, high blood pressure, headaches, weakness, cramping and convulsions.
+4.1. AIR COMPOSITION The mixture of gases that makes up the earth's atmosphere is known as air. It is composed mainly of nitrogen, oxygen, with small amounts of carbon iv oxide (CO₂), noble gases and water vapour. The composition of air is not constant and changes from place to place. For example, in polluted areas, since the emissions of CO₂ are very high, they have the higher percentage of CO₂. The main components of air are: 78% N, 21% O, 0.03% CO₂, 1% noble gases, water vapour dust and smoke.
+1. Atmospheric Nitrogen: Nitrogen occupies 78% of the earth's atmosphere and it is the most abundant gas on the planet earth. The presence of nitrogen in air helps to slow down combustion and corrosion. When you blow over a burning candle you notice that it extinguishes. If nitrogen were absent in air, we would be unable to light even a cigarette without it bursting into flames. At the same time, metals would corrode so rapidly that it would be impractical to use many of them.
+2. Atmospheric Oxygen: Air comprises 21% oxygen. It is the most active constituent. It is necessary for cellular respiration in all living organisms, and is needed for burning and rusting.
+3. Atmospheric Carbon (iv) Oxide, CO₂: The atmosphere contains about 0.03% by volume of CO₂. It is mainly produced due to respiration by living organisms and the burning of fuel.
+4. The Noble Gases: The noble gases constitute about 1% by volume of air and are characterised by their chemical inertness. The consist of He, Ne, Ar, Kr, Xe, and Rn. Of these, Ar is the most abundant in the atmosphere.
+5. Water Vapour in the Air: Water vapour is present in the atmosphere as a result of evaporation from water bodies like rivers, lakes, and oceans. Its presence in the air can easily be shown by using a deliquescent substance like CaCl₂. Such a substance would turn into a solution if it is left exposed to the atmosphere for a couple of days.
+6. Dust and Smoke Particles: Smoke is present in the atmosphere due to the burning of fuels. Dust particles are also present in air which we observe when we see a ray of light in a dark room.
+4.1.1. Air Pollution Many of air activities increase the amount of CO₂ in air and also introduce undesirable substances known as pollutant into the air. Industrialization has caused a tremendous increase in the release of pollutants into the air. In many places these pollutants are present in concentration that cause harm to human, animal and plant life. The main cause of air pollution is the combustion of fossil fuels such as coal, petrol, gasoline, and gases. Most factories, power plants and vehicles such as motor cars, trains and air crafts use fossil fuels to obtain energy. In the process, many pollutants are released into the air.
+
+Page 34 — 4.1.2. Air Pollutants The main air pollutants are as follows:
+Particulate matter (tiny solids)
+Oxides of carbon
+Oxides of sulphur and nitrogen
+Gaseous hydrocarbons (HCs) and chlorofluoro-carbons
+1. Particulate Matter: Smoke, soot and dust are emitted mainly by industrial processes and the burning of coal and wood fires. They damage the respiratory system, especially the lungs. motor cars using lead petrol. Lead dust can cause lead poisoning and injury to the nervous system.
+2. Oxides of Carbon: CO is a colourless, odourless and poisonous gas. It is produced in large amounts when the carbon in the fuel is burnt incompletely. Motor vehicles are the largest source of CO emission. CO if inhaled competes with haemoglobin in the blood. This causes a reduction in the amount of oxygen that is carried to the body tissues. CO can cause brain damage, dizziness, headaches and fatigue. CO₂ is produced by many processes which use fossil fuel as source of energy. This excessive production of the gas, together with deforestation, has caused an increase in the level of atmospheric CO₂. An increase in the level of CO₂ result in global warming (climate change). CO₂ is a greenhouse gas.
+3. Oxides of Nitrogen and Sulphur: Oxides of nitrogen are produced when combustion of fuel occurs at high temperatures. The major sources of these pollutants (e.g., NO, NO₂) are from the exhaust of transportation vehicles. Oxides of sulphur are acidic, corrosive and poisonous. When sulphur containing coal is burnt, it gives off SO₂. Most of the SO₂ comes from electric power stations and industrial plants. Oxides of S and N dissolve in rain water to produce acids. This results in the fall of acid rain which is harmful to plants and animals, buildings and metal structures. The oxides N and S cause irritation of the eyes, nose, throat and respiratory tissues.
+4. Hydrocarbons (HCs): HCs are released into the air when fuels evaporate from storage tanks. They are also found in the exhaust of motor vehicles when fuel is burnt incompletely. HCs cause cancer.
+5. Chlorofluorocarbons (CFCs): These are man-made chemicals such as Freon which are used as propellant for spray cans, coolants in refrigerators and air conditioners, and for making plastic foams. When it is released to the atmosphere, it attacks ozone layer, therefore causing depletion in the ozone layer.
+Ozone layer is found in the stratosphere. It is important because it acts as a shield preventing too much ultra – violet light from reaching the earth's surface. A diminishing ozone layer means an increase in the level of UV radiation that reaches the earth. This poses a danger to human health and may cause skin cancer and sun burns. It may also damage our body's defence system thus lowering our resistance to disease.
+
+Page 35 — 4.1.3. Air Purification The different methods of air purification include: 1. Activated Carbon: Activated carbons is a porous material which is made from coconut shells, coal and wood. It is highly porous and has a large surface area that can capture and remove gas pollutants. When air passes through the surface of activated carbon, gas pollutants get attracted to activated carbon are cigarette smoke gas, odours and chemical fumes. Some pollutants removed by activated carbon are cigarette smoke gas, odours and chemical fumes.
+2. HEPA/Mechanical Filtration: High Efficiency Particulate Air filtration is a kind of mechanical filtration that is made of fabric – like materials and operate by removing particulates from the air by simply catching them in the fibres. The air molecules are allowed to pass through the filter materials and the larger particles get trapped in the fibres. HEPA removes particulates such as dust, smoke, bacteria, viruses and radioactive fallout.
+3. UV – Light: UV air purifiers are designed to use short – wave ultraviolet light to activate air borne pathogens and microorganisms like bacteria and viruses.
+4. Ionizers: Air ionizers or electrostatic air cleaners use electricity to electrically trap charged molecules in the air. These ions cause the pollutants to stick to the surfaces like the wall and the floor. Basically, ionizers take the pollutants out of the air and put them in the walls and funitures.
+5. Ozone Air Generator: One of the most common ways to clean air and remove strong odours is through the use of ozone air generator. Ozone can neutralise some chemicals, but it can take months for this process to occur. Ozone generators produce ozone that can neutralize odours and kill bacterial.
+4.2. WATER Water is one of the most common substances known. It is a good solvent for many substances and rarely occurs in its pure form in nature.
+4.2.1. Sources of Water Sources of water include rainwater, spring water, well-water, river water, lake water, ocean water, and sea-water. Rain water is the purest form of natural water because it is formed as a result of the condensation of water vapour in the atmosphere. Spring water contains a considerable amount of mineral salts; but very little suspended impurities such as dust and bacteria, so it is a good source of drinking water.
+Types of Water Water is of two types namely hard water and soft water. 4.2.2. Hard Water or Hardness of Water: Hard water will not form later readily with soap. It contains dissolved salts such as calcium tetraoxosulphate (iv), magnesium tetraoxosulphate (iv) and calcium hydrogen trioxocarbonate (iv). The presence of Ca²⁺ and Mg²⁺ causes hard water.
+The two types of hard water include temporary hard water and permanent hard water.
+1. Temporary Hardness of Water: This can easily be removed by boiling. This hardness is caused by the presence of dissolved calcium hydrogen trioxocarbonate (iv), Ca(HCO₃)₂, which decomposes on heating. The CaCO₃ formed is insoluble and this brings the Ca²⁺ out of...
+
+Page 36
+...solution as a precipitate. Once Ca²⁺ are out of the solution, the soap that is added to the water will be available for the formation of lather. Ca(HCO₃)₂(aq) → CaCO₃(s) + H₂O(l) + CO₂(g) (Soluble) → (insoluble)
+Temporary hardness can be removed by boiling and addition of slaked lime, Ca(OH)₂. Ca(HCO₃)₂(aq) + Ca(OH)₂(s) → CaCO₃(s) + H₂O(l) (Soluble) (slightly soluble) → (insoluble)
+4.2.3. Effect of Temporary Hardness i. Furring of Kettles and Boilers: When a kettle or boiler has been used to boil temporarily hard water for some time, the inner surface becomes coated with a white fur – like layer. This layer is due to the gradual deposition of CaCO₃ from the decomposition of Ca(HCO₃)₂.
+ii. Stalagmites and Stalactites: These are pillars of limestone found in hot caves. When hard water flows temporarily over the top of the cave, drop of water tend to drip through cracks in its roof. The Ca(HCO₃)₂ in the water then become decomposed by the heat inside the cave leaving deposits of CaCO₃ on the roof and floor of the cave. A calcium trioxocarbonate (iv), CaCO₃ structure growing downward from the roof of the cave is known as a stalactite while the one growing upward from the floor is known as stalagmite.
+2. Permanent Hardness: Permanent hardness of water can only be removed by using chemicals. It is caused by the presence of Ca²⁺ and Mg²⁺ in the form of soluble tetraoxosulphate (vi) and chlorides.
+4.2.4. Removal of Permanent Hardness 1. Addition of Washing Soda, Na₂CO₃: This removes the Ca²⁺ and Mg²⁺ as the insoluble calcium and magnesium trioxocarbonates (iv) respectively. Na₂CO₃(aq) + CaSO₄(aq) → CaCO₃(s) + Na₂SO₄(aq) (Soluble) → (insoluble) Na₂CO₃(aq) + MgSO₄(aq) → MgCO₃(s) + Na₂SO₄(aq)
+2. Addition of Caustic Soda, NaOH: This removes Ca²⁺ and Mg²⁺ as insoluble calcium and magnesium hydroxides respectively. 2NaOH(aq) + CaSO₄(aq) → Ca(OH)₂(s) + Na₂SO₄(aq) 2NaOH(aq) + MgSO₄(aq) → Mg(OH)₂(s) + Na₂SO₄(aq) (Soluble) → (insoluble)
+Permutate or Zeolite: This is an ion exchange resin used industrially and in home for softening water. It is naturally occurring sodium aluminium trioxosilicate (iv) (known as sodium olite). As the hard water is passed through the resin, the sodium ions will go into solution while the unwanted calcium and magnesium ions take their place in the complex salt.
+
+Page 40
+4. Combination Reaction: Carbon combines directly with certain elements such as S, H, Ca, and Al at a very high temperature. C(s) + S(s) → CS₂(s) C(s) + H₂(g) → CH₄(g) 2C(s) + Ca(s) → CaC₂(s) 3C(s) + 4Al(s) → Al₄C₃(s)
+5. As Reducing Agent: Carbon is a strong reducing agent. It reduces the oxide of the less active metals to the metals. Fe₂O₃(s) + C(s) → Fe(s) + 3CO(g) CuO(s) + C(s) → 2Cu(s) + CO₂(g)
+6. Reaction with Strong Oxidizing Agent: When carbon is heated with HNO₃, H₂SO₄, it is oxidized to CO₂. C(s) + 4HNO₃(aq) → 2H₂O(l) + 4NO₂(g) + CO₂(g) C(s) + 2H₂SO₄(aq) → H₂O(l) + 2SO₂(g) + CO₂(g)
+5.0.5. Application of Carbon in Nursing Practice
+Poisoning Management: Activated charcoal is widely used in emergency care for patients who have ingested toxic substances or overdosed on drugs.
+Wound Care and Infection Control: Activated carbon is used in chronic wounds, burns, and infected ulcers. This helps by adsorbing wound odor, reducing bacterial load and maintaining a cleaner wound environment.
+Respiratory Protection: Nurses sometimes use carbon-based respirator masks in high-risk environments (e.g., handling chemotherapy drugs, airborne pathogens, or hazardous chemicals). The carbon filter helps trap toxic vapors and gases.
+Water and Dialysis Treatment: Activated carbon is used in water purification systems in hospitals and dialysis centers. This ensures patients receive safe, contaminant-free water during hemodialysis.
+Drug and Device Preparation: Carbon is used in filtration systems in pharmacy and laboratory settings, ensuring sterile solutions free of impurities. Some medical devices incorporate carbon coatings for biocompatibility and durability.
+Diamond is mainly applied in surgical precision tools, dental instruments, and durable coatings that improve patient outcomes. This is because diamond edges are extremely sharp and precise, causing less tissue damage and faster healing.
+Graphite finds use in medical equipment, protective gear, and electrodes in monitoring and treatment devices, supporting nursing care and patient safety. Graphite is used in lubricants for surgical instruments and syringes, ensuring smooth movement without toxic effect.
+
+Page 41 — 5.1. HYDROCARBON Hydrocarbon is an organic compound consisting of hydrogen and carbon. Hydrocarbons are generally colorless and hydrophobic; their odor is usually faint, and may be similar to that of gasoline or lighter fluid. They occur in a diverse range of molecular structures and phases: they can be gases (such as methane and propane), liquids (such as hexane and benzene), low melting solids such as paraffin wax and naphthalene or polymers such as polyethylene and polystyrene. A hydrocarbon is an organic compound composed exclusively of hydrogen and carbon atoms. These compounds can form various structures, including chains, rings, or branched chains, and they serve as fuels, lubricants, and raw materials for many products, such as plastics and fibers. Hydrocarbon can be generally classified into four subcategories, namely alkanes, alkenes, alkynes, and aromatic hydrocarbons.
+5.1.1. Classification of Hydrocarbon
+[Classification diagram showing: Hydrocarbons → Aliphatic/Acyclic (→ Saturated (Alkanes) and Unsaturated) and Alicyclic (→ Homocyclic and Heterocyclic → Aromatic, Non-Aromatic, Anti-Aromatic)]
+5.1.2. Types of Hydrocarbons 1. Saturated Hydrocarbon: In these compounds, carbon-carbon atoms and carbon-hydrogen atoms are held together by single bonds. These single-bonded compounds are the simplest hydrocarbons. These types of hydrocarbons do not have double or triple bonds; they have single bond. They are together called alkanes which have a general formula of CₙH₂ₙ₊₂. For example, CH₄C₃H₆.
+2. Unsaturated Hydrocarbon: These compounds consist of a single, double or triple bond between carbon-carbon atoms. The double-bonded compounds are called alkenes, and the triple-bonded compounds are called alkynes. The general formula for alkenes is CₙH₂ₙ, and for alkynes, the general formula is CₙH₂ₙ₋₂.
+3. Cycloalkanes: These hydrocarbons possess one or multiple carbon rings. The hydrogen atom is attached to the carbon ring e.g., cyclopentane, cyclopropane, etc.
+
+Page 42
+4. Aromatic Hydrocarbon: They are also called arenes. Arenes are compounds which consist of at least one aromatic ring. 5. Aliphatic Hydrocarbon: They are straight chain structures having no rings in them. 6. Alicyclic Hydrocarbons: They are hydrocarbons having a ring structure in them.
+Functional Group A functional group is an atom, a radical (group of atoms) or a bond common to a homologous series and which determines the main chemical properties of the series. Homologous series is a family of organic compounds with similar chemical properties and functional groups in which each successive member differs by a repeating unit of –CH₂.
+Homologous Series
+General Formula
+Functional Group
+First Member (Molecular Formula)
+IUPAC Name of First Member
+Alkanes
+CₙH₂ₙ₊₂
+– (single bond)
+CH₄
+Methane
+Alkenes
+CₙH₂ₙ
+–C=C– (double bond)
+C₂H₄
+Ethene
+Alkynes
+CₙH₂ₙ₋₂
+–C≡C– (triple bond)
+C₂H₂
+Ethyne
+Alcohols
+CₙH₂ₙ₊₁O
+–OH (hydroxyl)
+CH₃OH
+Methanol
+Aldehydes
+CₙH₂ₙO
+–CHO (formyl)
+HCHO
+Methanal (formaldehyde)
+Ketones
+CₙH₂ₙO
+–CO– (carbonyl)
+CH₃COCH₃
+Propanone (acetone)
+Carboxylic Acids
+CₙH₂ₙO₂
+–COOH (carboxyl)
+HCOOH
+Methanoic acid or formic acid
+Esters
+CₙH₂ₙO₂
+–COOR (alkoxycarbonyl)
+HCOOCH₃
+Methyl methanoate
+Ethers
+CₙH₂ₙ₊₂O
+–O– (alkoxy)
+CH₂OCH₃
+Methoxy-methane (dimethyl ether)
+Amines
+CₙH₂ₙ₊₁NH₂
+–NH₂ (amino)
+CH₃NH₂
+Methanamine (methylamine)
+Amides
+CₙH₂ₙO(NH₂)
+–CONH₂ (amide)
+HCONH₂
+Methanamide (formamide)
+Haloalkanes
+CₙH₂ₙ₊₁X (X = Cl, Br, I)
+–X (halogen)
+CH₃Cl
+Chloromethane
+
+
+That covers all the text from the images provided. The content spans chemistry topics including acids, bases, salts, hydrolysis, volumetric analysis/titration, electrolysis, air composition and pollution, water hardness, carbon chemistry, and hydrocarbons — all oriented toward nursing practice applications.
+Here is the extracted text from all the new images:
+
+Page 17
+HCl ⇌ H⁺ + Cl⁻ HNO₃ ⇌ H⁺ + NO₃⁻ H₂SO₄ ⇌ 2H⁺ + SO₄²⁻
+2. Weak Acids: Weak acids are partially ionised in water. Such acid solutions have a low concentration of hydrogen ions, H⁺. Examples include: Trioxocarbonate(iv) acid. H₂CO₃ ⇌ 2H⁺ CO₃²⁻ Tetraoxophosphate(v) acid. H₃PO₄ ⇌ 3H⁺ + PO₄³⁻ Ethahnoic acid. CH₃COOH ⇌ H⁺ + CH₃COO⁻ Trioxosulphate(iv) acid. H₂SO₃ ⇌ 2H⁺ + SO₃²⁻
+3.0.3. Basicity of an Acid Acids in aqueous solution yield H⁺ which can be replaced by metallic ions. Therefore, basicity of an acid is the number of replaceable hydrogen ion, H⁺, in one molecule of the acid. Basicity of some common acids includes:
+Acid
+Ions Produced
+Basicity
+HCl, HNO₃
+H⁺, Cl⁻
+1 or monobasic
+H₂SO₄
+2H⁺, SO₄²⁻
+2 or dibasic
+H₃PO₄
+3H⁺, PO₄³⁻
+3 or tribasic
+CH₃COOH
+H⁺, CH₃COO⁻
+1 or monobasic
+
+N/B: Not all the hydrogen atoms in a molecule of an acid are replaceable by a metal. CH₃COOH for instance, has for H – atoms per molecule of an acid, but only one of these is replaceable by a metal. CH₃COOH is therefore monobasic. CH₃COOH(aq) + NaOH(aq) → CH₃COONa(aq) + H₂O(l)
+3.0.4. Physical Properties of acid
+Acids have a sour taste
+Acids turn blue litmus paper red
+Concentrated acids are corrosive
+Acids have a pH value ranging from 1–6 on the pH scale
+
+Page 32
+4.0.6 Faraday's Laws of Electrolysis The quantity of products liberated at the electrode during an electrolysis is dependent on:
+The magnitude of the steady current passed
+The time flow of the steady current
+The ionic charge of the liberated element
+Faraday's First Law of Electrolysis Faraday's first law electrolysis states that the mass of an element discharged during an electrolysis is directly proportional to the quantity of electricity passing through it. Q = It M α It, M = Eit Where M is mass (g), I is current (ampere), t is time (second) and E is constant
+Faraday's Second Law of Electrolysis This law states that when the same quantity of electricity is passed through different electrolytes, the relative number of moles of the elements discharged are inversely proportional to the charges on the ions of the elements. M⁺ + e⁻ → M A⁻ → A + e⁻
+4.0.7. Uses of Electrolysis
+Extraction of elements both metals and non – metals
+Purification of metals (Hg, Cu, Ag, Au)
+Electroplating of one metal by another
+Preparation of certain important compounds such as NaOH, NaClO₃
+4.0.8. Relevance of Electrolysis in Nursing Practices Electrolytes in human bodies include Na, Ca, K, bicarbonate, Mg, chloride, and phosphate. They are found in the blood, urine, and sweat. They are involved in many essential processes in the body:
+The heart, muscle and nerve cells use electrolyte such as Na⁺ to carry electrical impulses to other cells.
+Na⁺ also helps to maintain fluid balance through osmosis. i.e., movement of water from dilute solution (more water and fewer electrolyte) to a more concentrated solution (less water and more electrolyte).
+Ca²⁺ and Mg²⁺ regulate nerve and muscle function, and Ca²⁺ for building of strong bones and teeth.
+Electrolyte helps to maintain blood pH level.
+Electrolyte balance blood acidity and help to rebuild damaged tissues.
+
+Page 37
+4.2.5. Advantages of Hard Water
+The calcium salt better than soft water does to form dissolved minerals in it.
+Hard water is present in hard water while soft water does not.
+It helps animals such as snails and crabs to make their shells.
+4.2.6. Disadvantages of Hard Water
+It requires a lot of soap before it can form lather during washing.
+Hard water causes furring of boilers and pipes while soft water does not.
+Hard water cannot be used in dyeing and tanning.
+4.4. Water Pollution Water pollution threatens aquatic life and changes water bodies into foul smelling scenes. It affects our health because of the harmful substances that accumulate in aquatic animals, one of our main sources of food. The main cause of water pollution is the indiscriminate dumping of solid and liquid wastes into water bodies.
+The common water pollutants are:
+Refuse and Sewage: Sewage is mostly organic matter. It is broken down into simple substances by decomposers – called bacteria. In the process, the bacteria use up the dissolved oxygen. Too much sewage in the water body causes an increase in the bacterial population. This reduces the level of oxygen in the water body causes an increase in the bacterial population. This reduces the level of oxygen in the water and eventually the water becomes clogged up and fish/aquatic organisms and eventually the water become clogged up and four – smelling, dead of aquatic organisms and eventually the water body becomes clogged up and four – smelling, dead of aquatic organisms like fish. If we eat such fish regularly, the mercury accumulates in our bodies and eventually leads to mercury poisoning.
+
+
+Industrial and Agricultural Wastes: Many harmful chemical wastes like acids, alkalis, biodegradable compounds, organic solvents, fertilizers, detergents and insecticides are non-biodegradable. They cannot be broken down into harmless compounds by living organisms. They remain in water and harm aquatic life. Marine creatures. They cannot be broken down into harmless compounds by living organisms. They remain in water and harm aquatic life, Marine creatures. The oil floats on water and kills most of the marine life in the affected area.
+
+
+Crude Oil Spills: Carelessness and accidents in oil rigs and tanks cause crude oil spills in water bodies. The oil floats on water and kills most of the marine life in the affected area.
+
+
+4.5. Water Purification Water is purified by various methods which include:
+Boiling: Boiling water is the cheapest and safest method of water purification since it removes most microbes causing intestinal disease.
+Distillation: This involves boiling water to produce vapour. The vapour contacts a cool surface where it condenses as a liquid. 99.9% pure water can be obtained by distillation.
+Filtration: Filtration is one of the effective water purification methods that utilizes chemical adsorption process that effectively removes unwanted compounds from water. This method uses physical and chemical process to purify water and it is safe for human consumption. Filtration...
+
+Page 38
+...removes both large compounds and small compounds, dangerous contaminants that cause disease. 4. Sedimentation: Sedimentation is a process that removes solids that float and settle in the water. 5. Coagulation: this is the addition of chemicals (coagulants) to the water to bring the non-settling particles into larger, heavier masses of solids called floc. Aluminium sulphate (alum) is the most common coagulant used for water purification. 6. Disinfection: Addition of chemicals such as chlorine to kill any remaining parasites, bacteria or viruses in the water.
+5.0. CARBON Carbon is a known metal known for a long time under the names charcoal, soot and diamond. It occurs naturally as diamond and graphite. Carbon also occurs in an impure form as coal and in the combined state as petroleum, wood and natural gas.
+5.0.1. Allotropes of Carbon The ability of carbon to exist in various forms in the same physical state is known as allotropy. Diamond and graphite are two allotropic forms of carbon. They have the same physical properties but different chemical properties.
+1. Diamonds: Diamonds has the following characteristics:
+They are the purest form of naturally occurring carbon
+They are colourless, lustrous solids
+It has high melting point and it is the hardest substance known
+They are octahedral in shape
+It is very dense and resistant to chemical attack
+It is non-conductor of electricity because there are no free valence electrons in the diamond crystals.
+Uses of Diamond
+It is used as abrasives to sharpen hard tools
+It is used as jewellery
+Because it is dense and hard, it is used industrially in drills for mining.
+2. Graphite: Graphite has the following characteristics:
+It is an opaque black solid.
+It is soft and flakes easily.
+It has a high melting point but it is less dense than diamond.
+It is chemically inert.
+It is a good conductor of electricity because of the presence of mobile electrons in the crystal lattice.
+
+Page 43 — 5.1.3. Relevance of Hydrocarbon in Nursing Practice Hydrocarbons and their derivatives are essential in nursing practice through drug formulations, wound care, anesthesia, disinfectants, medical equipment, and patient care products. They indirectly support nurses in treatment, prevention of infection, patient comfort, and hospital operations.
+1. Pharmaceutical Formulations:
+Many drugs are synthesized from hydrocarbon backbones (e.g., anesthetics, analgesics, antiseptics).
+Hydrocarbon derivatives like benzene rings are present in drugs such as aspirin, paracetamol, and antibiotics.
+Alkanes and alkenes are used as raw materials for drug development.
+2. Medical Supplies and Equipment:
+Petrolatum (Vaseline) – a semisolid hydrocarbon mixture used in wound care, to prevent dryness and protect skin.
+Paraffin wax – used in making ointments, dressings, and in physiotherapy (heat therapy for joint pain).
+Polyethylene and polypropylene (from hydrocarbons) – used to make IV bags, syringes, catheters, and disposable gloves.
+3. Anesthesia and Respiratory Care:
+Hydrocarbon derivatives (e.g., halothane, isoflurane, sevoflurane) are widely used inhalational anesthetics in surgery.
+Some hydrocarbon-based propellants are used in metered-dose inhalers for asthma patients.
+4. Energy Source in Healthcare Settings: Hydrocarbon fuels (LPG, natural gas, diesel) power hospital generators, sterilization units, and heating systems – ensuring continuity of patient care.
+5. Laboratory and Diagnostic Use: Hydrocarbon solvents (like hexane, toluene) are used in medical laboratories for extractions, cleaning, and diagnostic tests.
+6. Patient Care Products: Lotions, creams, and ointments often contain hydrocarbon derivatives (like mineral oil, paraffin) to soothe and protect skin.
+6.0. ORGANIC COMPOUNDS Compounds with carbon as one of the main elements are known as organic compounds. They contain carbon to carbon bonds. They occur naturally from living sources and can also be synthesized from inorganic compounds. Oxides of carbon (CO, CO₂), carbonate (CO₃²⁻, HCO₃⁻) and carbides (CaC₂, LiC₂) are not organic compounds because carbon is bonded directly to oxygen and metals.
+6.0.1. Classification of Organic Compounds 1. Based on the Structure of Carbon Atoms: Based on the structural arrangement of carbon atom, organic compounds are classified into aliphatic acyclic compounds (open chains), aliphatic cyclic compounds (closed chains) and aromatic compounds (ring compounds).
+
+Page 44 (unnumbered in image but context continues)
+Aliphatic acyclic compounds can be classified into two categories: saturated compounds (single bond compounds) and unsaturated compounds (double and triple bond compounds).
+Examples: [Structures shown for Ethane, Ethene, and Ethyne (H–C≡C–H)]
+Aliphatic cyclic compounds are the closed chain organic compounds. Examples: [Structures shown for Cyclobutene, Cyclopentane, Cyclohexane]
+Aromatic compounds are the ring structured organic compounds and are classified into homocyclic and heterocyclic compounds.
+The homocyclic compounds are the benzene ring compounds such as benzene or phenol. [Structures shown for Benzene and Phenol]
+The heterocyclic compounds are ring compounds in which carbon atom is replaced by a reactive inorganic element such as S, O, and N in an alicycle or aromatic compounds.
+Examples: [Structures shown for Furan, Pyridine, Thiophene]
+2. Based on their Presence in Living Things: Organic compounds are classified into biomolecules and non–biomolecules.
+Biomolecules are the biological molecules that are produced by cells and living organisms e.g., proteins, carbohydrate, lipids and nucleic acid.
+
+Page 48
+Examples: [Structures shown for Formaldehyde (Methanal), Acetaldehyde (Ethanal), Benzaldehyde]
+6.2.1. Application of Aldehydes in Nursing Practice
+Formaldehyde is used for fumigation
+Liquid formaldehyde (formalin) kills germs. It is used for tissues preservation and for embalment.
+Paraldehyde is a drug prepared from ethanal. It is used as anti – seizure for treatment of convulsions. It is also used as sedative and hypnotic to induce sleep.
+Glutaraldehyde is used as disinfectant for sterilizing surgical instruments.
+Trichloroethanal compounds are used as sedative and hypotics
+Aldehydes serve as intermediates in the preparation of drugs and antiseptics.
+6.3. CARBOHYDRATES Carbohydrate are naturally occurring organic compounds. They are the most abundant organic substances in nature and are essential constituents of all living things. These compounds contain C, H, and O atoms and have a general formula of CₙH₂ₙOₙ. Some carbohydrates are mainly synthesized by chlorophyll through photosynthesis where CO₂ combines with water from the soil to liberate glucose and oxygen. 6CO₂ + 6H₂O → (light/Chlorophyll) → C₆H₁₂O₆ + O₂
+6.3.1. Classification of Carbohydrates 1. Monosaccharides: These are simple sugars that are crystalline, soluble in water and have sweet taste. They are made up of three to six carbon atoms per molecule. The most common and important monosaccharides are the ones containing six carbon atoms per molecule, e.g., glucose, fructose etc. they possess aldehyde (–CHO) or ketone (–C=O) and two or more hydroxyl (–OH) groups. Those that contain –CHO group are called aldoses e.g., glucose, and those with –C=O group are called ketoses e.g., fructose. Monosaccharide can be divided into trioses, tetraoses, pentoses hexoses etc, depending on the number of carbon atoms in it.
+
+Page 49
+Name
+Formula
+Examples
+Trioses
+C₃H₆O₃
+Glycerose
+Tetroses
+C₄H₈O₄
+Erythrose
+Pentoses
+C₅H₁₀O₅
+Ribose
+Hexoses
+C₆H₁₂O₆
+Glucose, fructose, galactose, mannose
+
+[Structural formulas shown for Glucose, Fructose, Mannose, Galactose]
+2. Disaccharides: They are carbohydrates that yield two molecules of monosaccharides on hydrolysis. The component of monosaccharides in some important disaccharides are shown below:
+Component Monosaccharides
+Disaccharides
+Glucose + Fructose
+Sucrose (cane sugar)
+Glucose + Galactose
+Lactose (milk sugar)
+Glucose + Glucose
+Maltose (malt sugar)
+
+3. Polysaccharides: These are complex sugars that yield more molecules of monosaccharides on hydrolysis. They can be hydrolysed step by step to yield the component monosaccharides as the final products. They are all polymer of hexoses and have the general formula of (C₆H₁₀O₅)ₙ where n is a very large number. E.g., starch, glycogen (animal starch), inulin, and cellulose.
+6.3.2. GLUCOSE Glucose, commonly known as grape sugar or dextrose is present in fruit such as grapes, in honey and sap of plants. It is an aldohexose as it contains an aldehyde group (–CHO). It is the main source of energy for animal tissues and is present in the blood of animals. Glucose can be obtained by the hydrolysis of starch with dilute acid. C₆H₁₂O₆ = nC₆H₁₂O₆ = mH₄Q nC₆H₁₁O₆ Glucose can exist both in cyclic and acyclic forms.
+
+Page 51
+N/B: Sucrose is not a reducing sugar since it does not have any free carbonyl group. So it does not have any effect on Fehling's solution.
+6.3.4. STARCH Starch is a polysaccharide. It is composed of thousands of repeating glucose units linked together to form a giant branched molecule. It occurs naturally in most plants such as maize, cassava, yam, rice etc. Starch is insoluble in water, and a white powder with no taste, or smell. Starch undergoes hydrolysis to form glucose.
+[Starch Molecule structural diagram shown]
+N/B: Starch does not contain any free carbonyl group; therefore, it does not reduce Fehling's solution.
+Test for Starch Add a few drops of iodine to some boiled starch. A dark – blue coloration which disappears on heating and reappears on cooling results.
+Uses of Starch
+It is mainly used as food and as source of energy
+It is also used to produce ethanol and glucose
+It is used as a stiffening agent in textile industries and in the laundry
+It can be used as a thickening agent in various food products
+It is used as a sizing agent in paper industry.
+6.4. PROTEINS Proteins are molecules of amino acids. The building block of protein is called amino acid. Therefore, protein is formed from some amino acids linked up by peptide (amide) bonds in a specific sequence. Amino acids are basic structural units of proteins. Each amino acid contains amino group (–NH₂) and a carboxylic acid group (–COOH) as functional group in its molecule.
+[Structure of Amino acid diagram shown]
+
+Page 52
+[Diagram showing Formation of protein from amino acid and Peptide bond]
+Proteins are found in all living systems as structural components and as biologically important substances such as hormones, enzymes and pigments. Proteins are present in food such as fish, meat, eggs, milk, cheese, vegetables such as beans and peas.
+6.4.1. Hydrolysis of Protein Proteins can be hydrolyzed to give amino acids by boiling them with solution of HCl or NaOH.
+[Diagram showing Protein hydrolysis to Amino acids via peptide link]
+6.4.2. Test for Proteins
+Add a drop or two of Million's reagent to some egg – white solution in a test – tube. The formation of a white precipitate which turns brick – red on heating indicates the presence of proteins.
+Add three or four drops of concentrated HNO₃ to 2 cm³ of egg – white solution. The formation of an intense yellow color indicates the presence of proteins.
+6.4.3. Biological Importance of Protein
+It protects immune system, act as a defense system.
+Helps in blood clotting
+Protein transports ions and molecules, lipids, vitamins and minerals in the body. Hemoglobin transports oxygen in blood.
+Most enzymes are proteins, and they act as biological catalysts, speeding up biochemical reactions (e.g., digestion by amylase, lipase, pepsin).
+Many hormones are proteins, e.g., insulin, glucagon, growth hormone, which regulate metabolism and growth.
+Proteins act as receptors and signaling molecules, allowing communication between and within cells
+Proteins help maintain acid – base balance in the body by acting as buffers.
+
+Page 53 — 6.5. FATTY ACIDS Fatty acids refer to organic acids (carboxylic acids) with a very long hydrogen carbon. Naturally occurring fatty acids have even number of C – atoms between 11 and 24. It has a functional group of – COOH (carboxylic group).
+6.5.1. Classes of Fatty Acids 1. Saturated Fatty Acids: These are fatty acids with single C–C bonds. E.g., palmitic acid (C₁₆), stearic acid (C₁₈) and arachidic acid (C₂₀). Palmitic and stearic acids are the most abundant saturated fatty acids in human. 2. Unsaturated Fatty Acids: These are fatty acids with one or more double bonds. E.g., α-linolenic acid and docosahexaenoic acid. Unsaturated fatty acid is divided into two classes: i. Omega – 3 Fatty Acids: When the double bond is located 3 atoms away from the methyl group. ii. Omega – 6 Fatty Acid: When a double bond is located 6 atoms away from the terminal methyl group.
+6.5.2. Biological Importance of Fatty Acid
+Essential fatty acids (omega – 3 and omega – 6) are vital in patients diets for growth, wound healing and immune function.
+Fatty acids are components of topical ointments, creams, and dressing that promote wound healing, reduce inflammation and maintain skin integrity.
+It is used as energy storage
+It influences cell and tissue metabolism
+Fatty acid are the building blocks of fats in the body and in the food.
+Fatty acids helps in hormone production and signaling, brain development and function.
+6.6. LIPIDS Lipids are referred to as fats and oils which are organic compounds that are not readily soluble in water or polar solvents but are soluble in organic solvents. Fats are solids usually of animal origin while oils are liquids mainly from plants. Both are esters of trihydric alcohol, propane – 1,2,3 – triol (glycerin or glycerol).
+[Reaction showing Fatty acid + Alkanol (propane–1,2,3–triol) → Esters + 3H₂O]
+5.6.1. Physical Properties of Lipids Lipids are insoluble in water, but soluble in organic solvents such as ether, alcohol, acetone, and benzene. Their molecules have no ionic charges. They are colorless, odorless, tasteless and greasy in texture. They are either liquid or solid at room temperature.
+
+Page 54 — 6.6.2. Chemical Properties of Lipids 1. Saponification: Hydrolysis of fats and oils with caustic soda (alkali) yield glycerol and ammonia (K, Na) salts (soaps) of the fatty acids is known as saponification.
+CH₂COOCH₃ CHCOOCH + 3NaOH → CH₂COONa⁺ + CH₂OH CH₂COOCH₃ → CHCOONa⁺ + CHOH Fats and Oils → CH₂COONa⁺ + CH₂OH Soaps Glycerol (glycerin)
+2. Hydrogenation of oils: Oil can be changed into fat by hydrogenation using Nickel (Ni) as a catalyst. Margarine is made by this process. 3. Hydrolysis: Lipids undergo stepwise enzymatic hydrolysis to liberate fatty acids and glycerol.
+6.6.3. Biological Importance of Lipids
+Lipids help in transportation of many water – insoluble molecules
+Lipids are sources of fat – soluble vitamins and essential fatty acids.
+Lipids serve as energy stores. Fats stored in animals as glyceride is a potential source of energy
+Lipids are important component of plasma membranes
+Lipids are important dietary constituents of food and have high energy value
+Fats act as an insulating material in subcutaneous tissues.
+7.0. RADIOACTIVITY
+7.1. Natural Radioactivity Radioactivity is the spontaneous emission of radiation from the nucleus of an unstable atom. The substance which exhibits radioactivity is called radioactive substance. This radioactive substance emits radiation continually and spontaneously. The major radiations emitted are alpha, beta particles and gamma radiations. The time required for half of the atoms in a sample to decay is known as Half – life.
+7.2. Characteristics of Radioactivity
+A radioactive substance emits radiation spontaneously and continuously until a stable nucleus is obtained.
+Temperature, pressure and catalyst have no effect on the rate at which this radiation is emitted.
+The nucleus of radioactive elements emits alpha, beta and gamma radiations and gets converted into the nucleus of another element.
+The radiations emitted by radioactive substance can penetrate through opaque matter, affect photographic plates, ionize gases, causing fluorescence of some substances such as zinc sulphide and leaving tracks in a cloud chamber.
+Radioactivity is always associated with the release of energy called nuclear energy.
+
+Page 55
+The time taken by a radioactive substance to disintegrate half of its initial quantity is called Half–life.
+7.3. Artificial Radioactivity This is referred to as induced radioactivity or man-made radioactivity. It is the process of using radiation to make a previously stable material radioactive. Fast moving atomic particles such as neutrons, protons, deuterons, and alpha particles are used. Many isotopes such as Cobalt-60 (Co-60), iodine-131 (I-131) and phosphorus-32 (P-32) are produced by neutrons bombardment.
+The neutron is an effective bombarding particle and it brings about a nuclear decay since it is heavy and has no charge. Light elements bombarded by neutrons eject charged particles to form new elements. Heavy elements capture the neutrons to form isotopes of the original elements. ¹⁴₇N + ⁰₁n → ¹⁴₆C + ¹₁P ⁵⁹₂₇Co + ⁰₁n → ⁶⁰₂₇Co
+7.4. Radioactive Elements Radioactive elements are made up of elements whose atomic nuclei are unstable because of the presence of excess charge, and they undergo radioactive decay to form stable nuclei. Radioactive elements are naturally occurring and anthropogenic in origin. Naturally occurring radioactive elements include: Uranium – ²³⁸₉₂U, Thorium – ²³²₉₀Th, Radium – ²²⁶₈₈Ra, Radon – ²²²₈₆Rn, Plutonium – ²⁴²₉₄Pu, Neptunium – ²³⁷₉₃Np, Protactinium – ²³¹₉₁Pa etc.
+7.5. Types of Radioactive Radiation 1. Alpha – rays: These are fast moving positively charged particles each having a mass number of four, atomic number of two, and two units of positive charge. It is usually a helium nucleus, ⁴₂He. They have very low penetrating power, and are absorbed by a thin sheet of paper. They exert a very powerful ionizing effect upon any gas and can cause fluorescence in some materials, e.g., zinc sulphide.
+Alpha decay can be represented as follows: ᴬ₂X → ⁽ᴬ⁻⁴⁾₍Z₋₂₎Y + ⁴₂He Parent nucleus → daughter nucleus + α–particles
+Example: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He
+
+Page 56
+Beta – Rays: These are fast moving streams of electrons. They are negatively charged and have a relatively small mass. Each particle has a mass number of zero and a charge of –1, and is represented by the symbol ⁰₋₁e. They cause fluorescence in certain substances like anthracene.
+Beta decay can be represented as follows: ᴬ₂X → ᴬ₍₂₊₁₎Y + ⁰₋₁e Parent nucleus → daughter nucleus → β–Particle
+Examples: ²³⁴₉₀Th → ²³⁴₉₁Pa + ⁰₋₁e ¹⁴₆C → ¹⁴₇N + ⁰₋₁e
+3. Gamma – Rays: They are electromagnetic waves with very short wavelengths. They travel at the speed of light and are unaffected by an electric field. They have the least ionization power but they are the most penetrating. They can also cause fluorescence in certain substances like sodium iodide and zinc sulphide. Gamma decay (γ) is characterized by the emission of ionizing radiation, and does not contain mass number or charge. Example: ⁹⁹ₘ₄₃Tc → ⁹⁹₄₃Tc + ⁰₀γ
+Summary of the Properties of α, β, and γ Rays
+[Diagram showing deflection of α–rays, β–rays, and γ–rays in an electric field through a radioactive substance]
+
+Page 57
+Property
+Alpha particle
+Beta particle
+Gamma rays
+Nature of particles/ray
+Helium nuclei ⁴₂He
+Electrons ⁰₋₁e
+Electromagnetic radiation
+Electrical charge
++2
+–1
+No charge
+Mass
+4 units
+1/1836 unit
+No mass
+Velocity
+About one tenth that of light
+Greater than that of alpha, close to that of speed of light
+Speed of light
+Penetration
+Least
+Greater than alpha
+Greatest, very high
+Ionizing power
+Greater
+Greater than alpha
+Least
+Deflection
+Towards negative plate in electric field
+Towards positive plate in electric field
+Chargeless, hence unaffected by electric or magnetic field
+Absorber
+Thin paper
+Metal paper (aluminium foil)
+Large lead block
+
+7.6. Radioactive Isotopes and their Medical Applications Radioactive isotopes are atoms that have an unstable nucleus and undergo radioactive decay, emitting radiation.
+Co–60 (Cobalt–60): used in cancer treatment and sterilization
+³²P (Phosphorus–32): cancer detection and treatment, especially in eye and skin
+¹³¹I (Iodine–131): used in thyroid cancer treatment
+⁵⁹Fe (Iron–59): for diagnosis of anemia
+⁹⁹Tc (Technetium–99): for brain, thyroid, liver, bone marrow, lung, heart and intestinal scanning, and for blood volume detection.
+¹⁹⁸Au (gold–198): for liver disease diagnosis.
+7.7. Nuclear Reactions/ Energy Natural radioactivity is due to the spontaneous and uncontrolled decay of unstable nuclei. Such decay is usually accompanied by the evolution of large quantity of energy known as nuclear energy. Nuclear reactions referred to the process in which one or more nuclides are produced from the collisions between two atomic nuclei or one atomic nucleus and a subatomic particle. The nuclides produced from nuclear reactions are different from the reacting nuclei. ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁P ¹⁴₇N + ⁰₁n → ¹⁴₆C + ¹₁P ⁵⁹₂₇Co + ⁰₁n → ⁵⁹₂₇Co
+
+Page 58
+Types of Nuclear Reactions 1. Nuclear Fission: Nuclear fission is a process in which the nucleus of heavy element is split into two nuclei of nearly equal mass with a release of energy, gas and radiation. Example: ²³⁵₉₂U + ⁰₁n → ¹⁴⁰₅₆Ba + ⁹³₃₆Kr + 3⁰₁n + energy ²³⁵₉₂U + ⁰₁n → ¹³⁷₅₅Cs + ⁹⁵₃₇Rb + 3⁰₁n + energy
+2. Nuclear Fusion: This is a process in which two or more light nuclei fuse or combine to form a heavier nucleus with the release of energy and radiation. Example: ²₁H + ²₁H → ³₂He + ⁰₁n + energy ²₁H + ³₁H → ³₁H → ⁴₂He + ³⁰₁n + energy
+7.9. Health Hazards of Radioactive Substances Exposure to large amounts of radioactive substances has harmful physiological effect:
+It can cause changes in cell structure and body chemistry
+It causes genetic mutation
+Killing of cells
+It can lead to death
+It causes hair loss and skin burns
+It causes cancer of the bone marrow
+It damages blood vessels
+It can lead to vomiting and diarrhea
+7.10. Precautionary Measures taken against Radioactive Substances
+Distance yourself appropriately from sources of radiation
+Wear personal protective equipment
+Monitor the work area frequently for contamination control.
+Do not eat, drink, smoke or apply cosmetics in an area where unsealed radioactive substances are handled.
+Minimize accumulation of waste and dispose it appropriately.
+After completion of work, monitor yourself, wash thoroughly.
+Minimize time spent handling radioactive substances.
+Understand the nature of hazards and get practical training.
+7.11. Application of Radioactivity in Nursing Practice
+Radioactive material can be helpful to diagnose illness or in medical research.
+It is useful for the treatment of cancer of the thyroid gland. It destroys cancerous growths. Co–60 is used for this treatment, and I–131 is used for the treatment of cancer of the thyroid gland and leukemia.
+It is used for the treatment of infections.
+It is used for the sterilization of surgical equipment.
+
+Page 59
+It is used for killing of bacteria and germs (Co–60, gamma rays are employed).
+It can be used for preservation of food. Co–60, Cs–137 can be used for food preservation.
+It can be used to determine the age of animals or plant matter (C–14 can be employed).
+
+Page 60 — PRACTICAL APPLIED CHEMISTRY MANUAL
+GUIDELINES ON QUANTITATIVE ANALYSIS
+How to use pipette
+Rinse the pipette with distilled or deionized water to clean it, and then rinse it with the solution that is to be pipette.
+Draw the solution up the pipette by sucking the air out of it through its mouth.
+Close the mouth of the pipette with your index finger as soon as the level of the solution in the pipette is about 2 cm³ above the calibration mark on its stem. This helps to prevent the solution from flowing out of the pipette.
+Release the pressure of the index finger on the opening so as to allow the excess solution to flow out. This should be done until the meniscus just touches the calibration mark (make sure the eye is at the same level with the mark).
+To prevent any solution in the pipette from leaking, increase the pressure of the index finger on the mouth of the pipette.
+Guidelines on how to use Burette
+Rinse the burette with distilled or deionized water to clean it and then with the solution that is to be filled in it.
+Clamp the burette vertically; insert a clip onto the rubber tubing near its jet (or close the tap as the case may be).
+Via a funnel, pour the solution into it until the solution level is above the zero mark.
+Allow the solution to flow into the jet of the burette by opening the clip. Ensure that this solution runs out to displace air bubbles in the burette, and then close the clip when the meniscus is at a mark that can be read with ease.
+Rules on how to perform Titration
+Do not rinse conical flask with any of the solutions to be used in the titration.
+Pipette a fixed volume of the analyte into a conical flask and add a few drops of a suitable indicator. Shake the content of the flask.
+Place the conical flask on a white tile at the base of the retort stand.
+Fill the burette with the titrant, avoid air bubbles and note the initial reading (consider lower meniscus mark).
+Ensure that the jet lies slightly within the mouth of the flask by adjusting the burette height. This helps to prevent careless spilling of the solution during the titration process.
+
+Page 61
+Manipulate the burette clip/tap with your thumb and index finger to control the rate of flow of the titrant from the jet of the burette. While doing this, hold the neck of the flask with the other hand and swirl the flask to ensure complete mixing of the two solutions.
+The moment a sharp color change is observed, close the clip (turn off the tap), and note the final burette reading.
+Rules on how to present titration results/reports
+Vital information concerning the experiment such as name of indicator used, color change at end point, volume of pipette, names and concentrations of the solutions used (as provided in the question) should be stated.
+The readings must be tabulated.
+There should be vertical and horizontal lines to separate data and parameters in the table.
+Entries in the table should be concordant and also recorded to two decimal places. It should be noted that 26.28, 24.67, 28.02 cm³ etc., are wrong approximations because the burette is graduated in such a way that it is possible to read up to 0.05 cm³. Thus, readings such as 26.20, 24.65, 28.30, 24.50 cm³, etc., are correct approximations.
+Appropriate units should be assigned where necessary.
+Below is a sample to show how titration reports should be made.
+Titration Results Volume of pipette used: 25.00 cm³ Indicator used: Methyl orange Color change at end point: From yellow to orange A is a 0.05 m solution of HCl B is a solution of NaOH Balanced chemical equation
+Burette Readings (cm³)
+Rough
+I
+II
+III
+Final reading (cm³)
+
+
+
+
+
+
+
+
+Initial reading (cm³)
+
+
+
+
+
+
+
+
+Volume of acid used (cm³)
+
+
+
+
+
+
+
+
+
+
+Guidelines on how to average titer values
+Rough value should not be used for averaging.
+Values used for average should not differ from each other by more than 0.02 cm³.
+The average titre value should be assigned a unit.
+Rules on Calculations
+Correct units must be stated
+Concentration in moldm⁻³ should be recorded to 3 decimal places.
+All workings must be shown clearly.
+Unwanted calculations should be done with pencil.
+EXPERIMENT 1 A is a solution containing 0.025 moldm⁻³ tetraoxosulphate (vi) acid. B is a solution of sodium hydroxide.
+(a) Put A into the burette and titrate it against 25 cm³ portions of B using methyl orange as indicator. Record the volume of your pipette. Tabulate your readings and calculate the average volume of the acid.
+(b) From your results and the information provided, calculate the:
+Concentration of A in gdm⁻³
+Concentration of B in moldm⁻³
+Concentration of B in gdm⁻³.
+
+That completes all the text from the new images, covering pages 17, 32, 37–38, 43–44, 48–49, 51–58, 59, 60–61, and the guidelines/experiment page.
+
+Here is the extracted text from the image:
+
+Page 27 — 3.5.2. Calculations in Volumetric Analysis
+Volumetric analysis is used to standardize an unknown solution, determine the purity of substances and calculate molar mass, molar concentration, mass concentration, number of ions/particles, water of crystallization and solubility product. The calculations in each of these analyses involve:
+Balanced chemical equation of the reaction
+Volumes of solutions used
+Concentration of the standard solution.
+Amount/Volume = n/c
+Amount = Conc × Volume n = C × V
+CₐVₐ/CᵦVᵦ = nₐ/nᵦ = Mole ratio
+Where Cₐ is Conc of Acid, Cᵦ is Conc of Base, Vₐ is Volume of Acid, Vᵦ is Volume of Base, nₐ is number of moles of acid, nᵦ is number of moles of base.
+
+3.5.3. Application of Volumetric Analysis
+Volumetric analysis, and molarity are employed to determine the concentration of drugs by pharmaceutical companies.
+Molarity is used in determining the amount of some drugs to prescribe for a patient.
+Formulae for the calculation of dose of drugs and for the preparation of solution are based on molarity.
+
+4.0. ELECTROLYSIS Electrolysis is the chemical decomposition of a compound brought about by a direct current passing through it when it is either in solution or molten form.
+4.0.1. Terminologies in Electrolysis
+Electrolyte: This is a substance that conducts electricity when in solution or molten form. Electrolyte conduct electricity by the movement of ions in the electrolyte.
+Strong Electrolyte: Strong electrolytes undergo complete ionization and conduct electricity readily e.g., H₂SO₄, HCl, NaOH, KOH, NaCl, Na₂SO₄ etc. Strong acids, strong bases and salts formed by strong acids reacting with strong bases are strong electrolyte.
+Weak Electrolyte: Weak electrolytes do not dissociate or ionize completely. They do not readily conduct electricity. Weak acids, bases and water are weak electrolytes. e.g., CH₃COOH, H₂CO₃, Ca(OH)₂, H₂O, etc.
+
+
