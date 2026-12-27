@@ -85,6 +85,8 @@ ${courseData || "No course material loaded."}
     const tryGenerate = async (modelName) => {
       const completion = await openai.chat.completions.create({
         model: modelName,
+        // GPT-6 Luna and Terra accept a temperature only with reasoning off.
+        reasoning_effort: "none",
         // Lower temperature reduces creative drift and keeps answers closer to the source.
         temperature: 0.2,
         messages: [
@@ -98,18 +100,18 @@ ${courseData || "No course material loaded."}
 
     let reply;
     try {
-      reply = await tryGenerate("gpt-4o-mini");
+      reply = await tryGenerate("gpt-6-luna");
     } catch (e) {
       // On rate-limit (429) or transient server error (5xx), retry once and fall back.
       const transient = e?.status === 429 || (e?.status >= 500 && e?.status < 600);
       if (transient) {
         await sleep(600);
         try {
-          reply = await tryGenerate("gpt-4o-mini");
+          reply = await tryGenerate("gpt-6-luna");
         } catch (e2) {
           const stillTransient = e2?.status === 429 || (e2?.status >= 500 && e2?.status < 600);
           if (stillTransient) {
-            reply = await tryGenerate("gpt-4o");
+            reply = await tryGenerate("gpt-6.1-terra");
           } else {
             throw e2;
           }
